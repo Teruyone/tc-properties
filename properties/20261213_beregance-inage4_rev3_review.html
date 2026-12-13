@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>ベレガンス稲毛IV 再精査レポート rev3（路線価訂正版）— 不動産仕入部</title>
+<style>
+  body{font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:#f6f8fa;margin:0;color:#263238;line-height:1.7;}
+  .wrap{max-width:1050px;margin:0 auto;padding:24px;}
+  header.main{background:#b71c1c;color:#fff;padding:28px 32px;border-radius:10px 10px 0 0;}
+  header.main h1{margin:0 0 6px 0;font-size:24px;}
+  header.main .meta{opacity:.9;font-size:13px;}
+  .card{background:#fff;padding:20px 24px;margin-bottom:18px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.06);}
+  .card h2{margin-top:0;padding-bottom:10px;border-bottom:3px solid;font-size:18px;}
+  .card h3{margin-top:18px;}
+  .haruto h2{color:#ef6c00;border-color:#ef6c00;}
+  .ryo h2{color:#1565c0;border-color:#1565c0;}
+  .aki h2{color:#2e7d32;border-color:#2e7d32;}
+  .murata h2{color:#6d4c41;border-color:#6d4c41;}
+  .survey h2{color:#00838f;border-color:#00838f;}
+  .summary h2{color:#1a237e;border-color:#1a237e;}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13px;}
+  table th,table td{padding:7px 10px;border:1px solid #cfd8dc;text-align:left;}
+  table th{background:#eceff1;color:#37474f;}
+  .ok{color:#2e7d32;font-weight:700;}
+  .ng{color:#c62828;font-weight:700;}
+  .warn{color:#e65100;font-weight:700;}
+  ul{padding-left:22px;margin:8px 0;}
+  li{margin-bottom:4px;}
+  .banner{background:#ffebee;border:2px solid #b71c1c;color:#b71c1c;padding:12px 16px;border-radius:8px;margin-bottom:16px;font-weight:700;}
+  .banner-warn{background:#fff8e1;border:2px solid #f57f17;color:#e65100;padding:12px 16px;border-radius:8px;margin-bottom:16px;font-weight:700;}
+  .banner-info{background:#e3f2fd;border:2px solid #1565c0;color:#0d47a1;padding:12px 16px;border-radius:8px;margin-bottom:16px;}
+  .link-btn{display:inline-block;background:#1a237e;color:#fff !important;padding:8px 14px;border-radius:6px;text-decoration:none;font-size:13px;margin:4px 6px 4px 0;}
+  .link-btn.suma{background:#00838f;}
+  .link-btn.ig{background:#2e7d32;}
+  .link-btn.ig2{background:#558b2f;}
+  .link-btn.ig3{background:#827717;}
+  .link-btn.ig4{background:#9e9d24;}
+  .link-btn.dd{background:#1565c0;}
+  .link-btn.tg{background:#6a1b9a;}
+  .link-btn.tg2{background:#8e24aa;}
+  .kv{display:grid;grid-template-columns:140px 1fr;gap:4px 12px;font-size:14px;}
+  .kv dt{color:#546e7a;}
+  .kv dd{margin:0;}
+  .section-note{font-size:13px;color:#607d8b;}
+  .scenario-ng{background:#ffebee;color:#b71c1c;font-weight:700;}
+  .diff-box{background:#fff3cd;border-left:6px solid #ff6b00;padding:12px 16px;margin:16px 0;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="main">
+    <h1>ベレガンス稲毛IV 再精査レポート rev3（路線価訂正版）</h1>
+    <div class="meta">精査日: 2026-12-13 rev3 ／ 訂正: 路線価 32.0万 → 10.5万円/㎡（105D） ／ TC Capitals 不動産仕入部</div>
+  </header>
+
+  <div class="banner">🚨 rev2の積算評価は誤認識（路線価32万）により1,694万円過大評価。訂正後は全8パターンで積算比率≥60%NG転落</div>
+  <div class="banner-warn">⚠️ rev2「シナリオA×オリックス＝◎5/5クリア」は rev3では「2/5」にダウングレード</div>
+  <div class="banner-info">💡 訂正を受けてのチーム結論：<strong>見送り確信（強度アップ）</strong>。打ち返すなら<strong>強気4,140万／現実線4,565万</strong>の指値が必要</div>
+
+  <div class="card">
+    <h2 style="color:#b71c1c;border-color:#b71c1c;">🔴 訂正内容サマリー（rev2 → rev3）</h2>
+    <table>
+      <tr><th>項目</th><th>rev2（誤）</th><th>rev3（正）</th><th>影響</th></tr>
+      <tr><td>前面道路 路線価</td><td class="ng">32.0万円/㎡（320C）</td><td class="ok">10.5万円/㎡（105D）</td><td>chikamap.jpスクショ再確認で判明</td></tr>
+      <tr><td>借地権割合</td><td>C=70%</td><td>D=60%</td><td>相続税評価系に影響</td></tr>
+      <tr><td>土地積算額</td><td>2,520.6万円</td><td class="ng">827.1万円</td><td>▲1,693.5万</td></tr>
+      <tr><td>積算合計</td><td>4,433.3万円</td><td class="ng">2,739.8万円</td><td>▲1,693.5万</td></tr>
+      <tr><td>積算比率（4,800万時）</td><td class="ok">92.4% ✅</td><td class="ng">57.1% ❌</td><td>キャプテン基準NG</td></tr>
+      <tr><td>積算比率（4,950万時）</td><td class="ok">89.6% ✅</td><td class="ng">55.3% ❌</td><td>キャプテン基準NG</td></tr>
+      <tr><td>キャプテン基準</td><td>シナリオA×オリックス 5/5 ◎</td><td class="ng">全パターン 2/5 ❌</td><td>積算NG転落＋利回り8%未達</td></tr>
+    </table>
+    <p class="section-note">※ キャプテン提供のchikamap.jpスクショにより、前面道路直上の表示が「105D」であることが確認された。「320C」は画面内に存在しない誤認識。</p>
+  </div>
+
+  <div class="card">
+    <h2 style="color:#1a237e;border-color:#1a237e;">物件サマリー</h2>
+    <dl class="kv">
+      <dt>物件名</dt><dd>ベレガンス稲毛IV（Baielegance）</dd>
+      <dt>所在</dt><dd>千葉市稲毛区小仲台町661番2・4（分筆登記申請中）</dd>
+      <dt>交通</dt><dd>JR総武線「稲毛」駅 徒歩15分</dd>
+      <dt>価格</dt><dd>4,800万円 / 4,950万円（前回5,720万円から値下げ）</dd>
+      <dt>構造・築</dt><dd>木造2階建・新築（令和9年3月完成予定）</dd>
+      <dt>延床面積</dt><dd>91.08㎡（1F 45.54㎡／2F 45.54㎡）</dd>
+      <dt>土地面積</dt><dd>78.77㎡</dd>
+      <dt>戸数</dt><dd>4戸：1R×2戸（20.88㎡）・1K×2戸（25.44㎡）</dd>
+      <dt>取引態様</dt><dd>売主（株式会社アレップス）／仲介手数料0%</dd>
+      <dt>路線価（訂正）</dt><dd class="warn">10.5万円/㎡（D 60%・chikamap.jp 令和7年分）</dd>
+      <dt>ハザード</dt><dd>洪水・土砂・津波すべて非該当 ✅</dd>
+      <dt>想定賃料</dt><dd>資料=月286,000円（年343.2万）／ スマサテ=月276,000円（年331.2万）</dd>
+    </dl>
+  </div>
+
+  <div class="card">
+    <h2 style="color:#b71c1c;border-color:#b71c1c;">8パターン 一覧 — キャプテン基準 v5 判定</h2>
+    <table>
+      <tr><th>#</th><th>価格</th><th>賃料</th><th>融資</th><th>利回り</th><th>CF率</th><th>CCR</th><th>積算比率</th><th>v5判定</th></tr>
+      <tr class="scenario-ng"><td>A1</td><td>4,800万</td><td>資料</td><td>オリックス100%</td><td>7.15%</td><td class="ok">1.24%</td><td>—</td><td class="ng">57.1%❌</td><td class="ng">2/5</td></tr>
+      <tr class="scenario-ng"><td>A2</td><td>4,800万</td><td>資料</td><td>神奈川90%</td><td>7.15%</td><td class="ok">1.81%</td><td class="ng">14.5%</td><td class="ng">57.1%❌</td><td class="ng">2/5</td></tr>
+      <tr class="scenario-ng"><td>B1</td><td>4,800万</td><td>スマサテ</td><td>オリックス100%</td><td>6.90%</td><td class="ok">1.00%</td><td>—</td><td class="ng">57.1%❌</td><td class="ng">2/5</td></tr>
+      <tr class="scenario-ng"><td>B2</td><td>4,800万</td><td>スマサテ</td><td>神奈川90%</td><td>6.90%</td><td class="ok">1.58%</td><td class="ng">12.6%</td><td class="ng">57.1%❌</td><td class="ng">2/5</td></tr>
+      <tr class="scenario-ng"><td>C1</td><td>4,950万</td><td>資料</td><td>オリックス100%</td><td>6.93%</td><td class="ok">1.07%</td><td>—</td><td class="ng">55.3%❌</td><td class="ng">2/5</td></tr>
+      <tr class="scenario-ng"><td>C2</td><td>4,950万</td><td>資料</td><td>神奈川90%</td><td>6.93%</td><td class="ok">1.64%</td><td class="ng">13.1%</td><td class="ng">55.3%❌</td><td class="ng">2/5</td></tr>
+      <tr class="scenario-ng"><td>D1</td><td>4,950万</td><td>スマサテ</td><td>オリックス100%</td><td>6.69%</td><td class="ng">0.84%</td><td>—</td><td class="ng">55.3%❌</td><td class="ng">1/5</td></tr>
+      <tr class="scenario-ng"><td>D2</td><td>4,950万</td><td>スマサテ</td><td>神奈川90%</td><td>6.69%</td><td class="ok">1.41%</td><td class="ng">11.3%</td><td class="ng">55.3%❌</td><td class="ng">2/5</td></tr>
+    </table>
+    <p class="section-note">※ v5基準：価格≤1億・利回り≥8%・CF率≥1%・CCR≥15%・積算比率≥60%（5項目）。4,290万円以下なら利回り8%＋積算60%の両クリアが可能。</p>
+  </div>
+
+  <div class="card aki">
+    <h2>📊 アキ（IG+収支計算・路線価訂正版）</h2>
+
+    <div class="diff-box">
+      <strong>⚠️ 【訂正：rev2は路線価32万円誤認識】</strong><br>
+      前回rev2で使用した「320C＝32.0万円/㎡」は chikamap.jp 画面上に実在しない誤認識でした。<br>
+      キャプテン提供のスクショ再確認により、前面道路直上の正しい路線価は <strong>「105D＝10.5万円/㎡」（借地権割合60%）</strong>と判明。<br>
+      本rev3ですべての積算評価を訂正しました。<strong>1円の誤差どころか土地評価額で▲1,694万円の修正</strong>です。
+    </div>
+
+    <h3>訂正：積算評価（路線価10.5万円/㎡）</h3>
+    <table>
+      <tr><th>項目</th><th>rev2（誤）</th><th>rev3（正）</th><th>差分</th></tr>
+      <tr><td>路線価</td><td>32.0万円/㎡</td><td class="warn">10.5万円/㎡</td><td class="ng">▲21.5万/㎡</td></tr>
+      <tr><td>土地評価額（78.77㎡）</td><td>2,520.6万円</td><td class="warn">827.1万円</td><td class="ng">▲1,693.5万円</td></tr>
+      <tr><td>建物評価額</td><td>1,912.7万円</td><td>1,912.7万円</td><td>±0</td></tr>
+      <tr><td><strong>積算合計</strong></td><td>4,433.3万円</td><td class="warn"><strong>2,739.8万円</strong></td><td class="ng"><strong>▲1,693.5万</strong></td></tr>
+      <tr><td>積算比率（4,800万時）</td><td class="ok">92.4% ✅</td><td class="ng"><strong>57.1% ❌</strong></td><td class="ng">▲35.3pt</td></tr>
+      <tr><td>積算比率（4,950万時）</td><td class="ok">89.6% ✅</td><td class="ng"><strong>55.3% ❌</strong></td><td class="ng">▲34.3pt</td></tr>
+    </table>
+    <p class="ng"><strong>→ キャプテン基準「積算比率≥60%」全4シナリオでNG転落</strong></p>
+
+    <h3>固都税の微調整</h3>
+    <ul>
+      <li>土地課税標準額：13,425,176円 → <strong>4,406,962円</strong>（評価額×0.5327維持）</li>
+      <li>固都税年額：約 ▲12.6万円／年の減（土地分1.4%相当）</li>
+      <li>→ NOI・CFは年+12万程度の微増。主要指標には実質影響なし（誤差レベル）</li>
+    </ul>
+
+    <h3>8パターン再計算（主要指標）</h3>
+    <p class="section-note">※固都税微減分を反映。</p>
+    <table>
+      <tr><th>#</th><th>価格</th><th>融資</th><th>NOI</th><th>年返済</th><th>税前CF</th><th>CF率</th><th>CCR</th><th>返済比率</th><th>積算比率</th></tr>
+      <tr><td>A1</td><td>4,800</td><td>オリックス100%2.6%</td><td>268.5</td><td>209.0</td><td>59.5</td><td class="ok">1.24%</td><td>—</td><td>64.1%</td><td class="ng">57.1%❌</td></tr>
+      <tr><td>A2</td><td>4,800</td><td>神奈川90%2.25%</td><td>268.5</td><td>181.4</td><td>87.1</td><td class="ok">1.81%</td><td class="ng">14.5%</td><td>55.7%</td><td class="ng">57.1%❌</td></tr>
+      <tr><td>B1</td><td>4,800</td><td>オリックス100%2.6%</td><td>257.0</td><td>209.0</td><td>48.0</td><td class="ok">1.00%</td><td>—</td><td>66.4%</td><td class="ng">57.1%❌</td></tr>
+      <tr><td>B2</td><td>4,800</td><td>神奈川90%2.25%</td><td>257.0</td><td>181.4</td><td>75.6</td><td class="ok">1.58%</td><td class="ng">12.6%</td><td>57.7%</td><td class="ng">57.1%❌</td></tr>
+      <tr><td>C1</td><td>4,950</td><td>オリックス100%2.6%</td><td>268.5</td><td>215.6</td><td>52.9</td><td class="ok">1.07%</td><td>—</td><td>66.1%</td><td class="ng">55.3%❌</td></tr>
+      <tr><td>C2</td><td>4,950</td><td>神奈川90%2.25%</td><td>268.5</td><td>187.1</td><td>81.4</td><td class="ok">1.64%</td><td class="ng">13.1%</td><td>57.4%</td><td class="ng">55.3%❌</td></tr>
+      <tr><td>D1</td><td>4,950</td><td>オリックス100%2.6%</td><td>257.0</td><td>215.6</td><td>41.4</td><td class="ng">0.84%</td><td>—</td><td>68.5%</td><td class="ng">55.3%❌</td></tr>
+      <tr><td>D2</td><td>4,950</td><td>神奈川90%2.25%</td><td>257.0</td><td>187.1</td><td>69.9</td><td class="ok">1.41%</td><td class="ng">11.3%</td><td>59.5%</td><td class="ng">55.3%❌</td></tr>
+    </table>
+    <p class="section-note">金額単位：万円。</p>
+
+    <h3>積算60%を満たす逆算価格</h3>
+    <ul>
+      <li>積算合計2,739.8万円 ÷ 0.60 = <strong>約4,566万円が積算クリア上限</strong></li>
+      <li>さらに利回り≥8%を同時に満たすには：343.2万 ÷ 0.08 = <strong>4,290万円以下</strong>が必要</li>
+      <li>→ <strong>積算60%かつ利回り8%を両立する価格は4,290万円以下</strong>（現行価格から▲510万〜660万の指値）</li>
+    </ul>
+
+    <h3>アキの総合判断（rev3）</h3>
+    <ul>
+      <li>rev2で「◎5/5」と出した私の責任。chikamap.jpの路線価を周辺の高額路線価と誤認した結果、積算を1,694万円も過大評価</li>
+      <li>土地評価額を<strong>3倍以上に水増しして判定</strong>していたのは致命的ミス。再発防止のため、路線価は「前面道路直上の表示」を必ずキャプテンスクショで照合してから確定します</li>
+      <li>訂正後は<strong>積算57.1%で銀行担保評価が不利</strong>。オリックスのフルローン審査でも、担保不足で自己資金要求が入る可能性が高い</li>
+      <li>v5基準「積算≥60%」「利回り≥8%」の2項目で全シナリオNG。<strong>直近「読売ランド前」のような駅近強みもなく</strong>（徒歩15分）、手動発射の例外発動条件も満たさない</li>
+      <li>仮に打ち返すなら <strong>4,290万円以下</strong>の指値。現行4,800万から▲510万（▲10.6%）の値引き</li>
+    </ul>
+
+    <h3>IG+ URL（路線価10.5万円修正版）</h3>
+    <p>すべて <code>ik_route_price=10.5</code>・<code>_repayMode=元利均等</code>・劣化等級3・<code>costsRate=4</code>（売主）</p>
+    <p>
+      <a class="link-btn ig" href="https://teruyone.github.io/tc-properties/ig-sheet/?price=4800&grossYield=7.15&pi_price_inp=4800&pi_yield_inp=7.15&ltvInput=100&ltvRatio=100&costsRate=4&loanTerm=35&intRate=2.6&floorArea=91.08&effectRate=100&vacancyRate=5&parkVacancy=5&parkingUnit=0&parkingCnt=0&otherIncome=0&rentDecline=1&mgmtRate=2.75&bmUnit=200&utilUnit=50&buildUnit=550000&insurRate=0.3&taxRate=7&repairRate=0.1&restoreUnit=5000&turnover=25&adMonths=1&otherExpense=0&buildAge=0&taxRateIncome=20&pi_age_inp=0&pi_area_inp=91.08&pi_rooms_inp=4&ik_land_area=78.77&ik_route_price=10.5&ik_correction=1&ik_multiplier=1&ik_land_direct=0&ik_build_direct=0&buildRatio=70&_repayMode=%E5%85%83%E5%88%A9%E5%9D%87%E7%AD%89" target="_blank">📊 A: 4,800万×資料賃料</a>
+      <a class="link-btn ig2" href="https://teruyone.github.io/tc-properties/ig-sheet/?price=4800&grossYield=6.90&pi_price_inp=4800&pi_yield_inp=6.90&ltvInput=100&ltvRatio=100&costsRate=4&loanTerm=35&intRate=2.6&floorArea=91.08&effectRate=100&vacancyRate=5&parkVacancy=5&parkingUnit=0&parkingCnt=0&otherIncome=0&rentDecline=1&mgmtRate=2.75&bmUnit=200&utilUnit=50&buildUnit=550000&insurRate=0.3&taxRate=7&repairRate=0.1&restoreUnit=5000&turnover=25&adMonths=1&otherExpense=0&buildAge=0&taxRateIncome=20&pi_age_inp=0&pi_area_inp=91.08&pi_rooms_inp=4&ik_land_area=78.77&ik_route_price=10.5&ik_correction=1&ik_multiplier=1&ik_land_direct=0&ik_build_direct=0&buildRatio=70&_repayMode=%E5%85%83%E5%88%A9%E5%9D%87%E7%AD%89" target="_blank">📊 B: 4,800万×スマサテ</a>
+      <a class="link-btn ig3" href="https://teruyone.github.io/tc-properties/ig-sheet/?price=4950&grossYield=6.93&pi_price_inp=4950&pi_yield_inp=6.93&ltvInput=100&ltvRatio=100&costsRate=4&loanTerm=35&intRate=2.6&floorArea=91.08&effectRate=100&vacancyRate=5&parkVacancy=5&parkingUnit=0&parkingCnt=0&otherIncome=0&rentDecline=1&mgmtRate=2.75&bmUnit=200&utilUnit=50&buildUnit=550000&insurRate=0.3&taxRate=7&repairRate=0.1&restoreUnit=5000&turnover=25&adMonths=1&otherExpense=0&buildAge=0&taxRateIncome=20&pi_age_inp=0&pi_area_inp=91.08&pi_rooms_inp=4&ik_land_area=78.77&ik_route_price=10.5&ik_correction=1&ik_multiplier=1&ik_land_direct=0&ik_build_direct=0&buildRatio=70&_repayMode=%E5%85%83%E5%88%A9%E5%9D%87%E7%AD%89" target="_blank">📊 C: 4,950万×資料賃料</a>
+      <a class="link-btn ig4" href="https://teruyone.github.io/tc-properties/ig-sheet/?price=4950&grossYield=6.69&pi_price_inp=4950&pi_yield_inp=6.69&ltvInput=100&ltvRatio=100&costsRate=4&loanTerm=35&intRate=2.6&floorArea=91.08&effectRate=100&vacancyRate=5&parkVacancy=5&parkingUnit=0&parkingCnt=0&otherIncome=0&rentDecline=1&mgmtRate=2.75&bmUnit=200&utilUnit=50&buildUnit=550000&insurRate=0.3&taxRate=7&repairRate=0.1&restoreUnit=5000&turnover=25&adMonths=1&otherExpense=0&buildAge=0&taxRateIncome=20&pi_age_inp=0&pi_area_inp=91.08&pi_rooms_inp=4&ik_land_area=78.77&ik_route_price=10.5&ik_correction=1&ik_multiplier=1&ik_land_direct=0&ik_build_direct=0&buildRatio=70&_repayMode=%E5%85%83%E5%88%A9%E5%9D%87%E7%AD%89" target="_blank">📊 D: 4,950万×スマサテ</a>
+    </p>
+    <p>
+      <a class="link-btn tg" href="https://teruyone.github.io/tc-properties/tamagawa-analysis/20261213_beregance-inage4_4800_TG.html" target="_blank">📈 玉川式【4,800万】路線価10.5万訂正済</a>
+      <a class="link-btn tg2" href="https://teruyone.github.io/tc-properties/tamagawa-analysis/20261213_beregance-inage4_4950_TG.html" target="_blank">📈 玉川式【4,950万】路線価10.5万訂正済</a>
+    </p>
+  </div>
+
+  <div class="card haruto">
+    <h2>👤 ハルト（エリア・利回り分析）— rev3改訂</h2>
+
+    <div class="warn" style="padding:8px 12px;border-left:4px solid #e05a3b;background:#fff4ef;margin-bottom:12px;">
+      <strong>⚠️ rev2の前提訂正</strong>：前面道路の相続路線価は <strong>32万円/㎡ではなく 10.5万円/㎡（105D）</strong>でした（chikamap.jpスクショ再確認済）。これにより積算評価が rev2比▲1,694万円の <strong>約2,739万円</strong> に転落。利回りよりも先に<strong>積算が全シナリオで崩壊</strong>します。
+    </div>
+
+    <h3>① エリア相場との整合性（10.5万円/㎡は妥当か）</h3>
+    <ul>
+      <li>JR稲毛駅徒歩15分圏・小仲台町は<strong>千葉市の中では中位〜中下位の路線価帯</strong>。幕張・海浜幕張の14〜18万円帯に対し、小仲台は10〜13万円帯が主流で、<strong>10.5万円は想定レンジの下限寄り</strong>だが異常値ではない</li>
+      <li>同じ画面に見える <strong>135D（13.5万円/㎡）</strong>は<strong>幹線道路・バス通り</strong>側の路線。本物件の前面道路は<strong>裏道路・接道3.3m側</strong>なので、路線価ランクが1段下がるのは地勢的に妥当</li>
+      <li><strong>23地区（赤字）</strong>＝普通住宅地区で住宅ローン向け担保評価を受けやすいエリア特性はあるが、路線価の絶対値が低いため<strong>積算を押し上げる力は弱い</strong></li>
+      <li>借地権割合<strong>D=60%</strong>は、郊外住宅地の中では底地保有者優位の設定</li>
+    </ul>
+
+    <h3>② 発射できる価格の再逆算（2軸チェック）</h3>
+    <table>
+      <tr><th>到達基準</th><th>必要価格</th><th>対4,800万</th><th>積算比率</th><th>判定</th></tr>
+      <tr><td><strong>積算60%クリア上限</strong></td><td><strong>4,565万円</strong></td><td>▲235万</td><td>60.0%</td><td class="ok">✅ 積算OK（新・現実線）</td></tr>
+      <tr><td>v5(8.0%) × スマサテ</td><td><strong>4,140万円</strong></td><td>▲660万</td><td>66.2%</td><td class="ok">✅ 積算・利回り両クリア</td></tr>
+      <tr><td>v5(8.0%) × 資料賃料</td><td>4,290万円</td><td>▲510万</td><td>63.8%</td><td class="ok">✅ 積算・利回り両クリア</td></tr>
+      <tr><td>旧基準(7.1%) × スマサテ</td><td>4,665万円</td><td>▲135万</td><td>58.7%</td><td class="warn">⚠️ 利回りOK・積算NG</td></tr>
+      <tr><td>売主提示 4,800万円</td><td>4,800万円</td><td>±0</td><td>57.1%</td><td class="ng">❌ 積算NG</td></tr>
+      <tr><td>売主提示 4,950万円</td><td>4,950万円</td><td>+150万</td><td>55.3%</td><td class="ng">❌ 積算NG</td></tr>
+    </table>
+    <p><strong>重要な示唆</strong>：路線価訂正により、<strong>積算60%クリア上限（4,565万円）が利回りクリアライン（4,665万円）より先に効いてくる</strong>。rev2は「利回り」で見送っていたが、rev3は<strong>「積算」でもっと手前で見送り</strong>になる。</p>
+
+    <h3>③ カウンターオファー案の改訂</h3>
+    <table>
+      <tr><th>区分</th><th>rev2案</th><th>rev3改訂案</th><th>変更理由</th></tr>
+      <tr><td>強気</td><td>4,140万</td><td><strong>4,140万（主軸に昇格）</strong></td><td>v5利回り＋積算66.2%をダブルクリアする唯一の価格帯</td></tr>
+      <tr><td>現実線</td><td>4,650万</td><td><strong>4,565万（積算60%ライン）</strong></td><td>rev2現実線4,650万は積算58.7%でNG転落</td></tr>
+      <tr><td>妥協線</td><td>4,800万＋賃料保証</td><td><strong>妥協線なし（撤回）</strong></td><td>4,800万は積算57.1%で土地担保力NG確定</td></tr>
+    </table>
+    <p><strong>ハルトの推し発射価格</strong>：<span style="background:#ffe6b3;padding:2px 8px;border-radius:4px;"><strong>4,140万円（v5 8.0% × スマサテ × 積算66.2%）</strong></span> — 「920万ネゴを呑んだ売主なら、積算担保NGを根拠に<strong>さらに660万の指値を投げる価値あり</strong>。前面道路の路線価10.5万は売主も反論できない公的数字」</p>
+
+    <h3>④ 徒歩15分・1Kの長期保有リスク（担保ダブルパンチ警戒）</h3>
+    <ul>
+      <li>稲毛小仲台町は、千葉市中央部の再開発・幕張ベイパーク沿線のような<strong>将来性エリアからは1段外れた住宅地</strong></li>
+      <li>スマサテ乖離3.5%は「資料賃料が強気」ことを示唆。徒歩15分・狭小1Kは<strong>築5〜8年目から▲5〜10%の下落</strong>を見ておくべき</li>
+      <li>建物償却（木造22年）で<strong>毎年▲約53万ずつ土地値に近づく</strong>。<strong>出口売却時の金融機関評価は10年後に約2,200万、20年後に約880万</strong></li>
+      <li><strong>ダブルパンチ</strong>：賃料下落＋担保評価下落が同時進行。「売りたい時に売れない」典型パターン</li>
+    </ul>
+
+    <h3>⑤ ハルトの総合判断（rev3）</h3>
+    <p class="warn" style="font-size:1.05em;"><strong>見送り強度アップ（rev2「見送り継続」→ rev3「見送り確信」）</strong>。路線価訂正により<strong>積算担保という最後の砦が崩れた</strong>。</p>
+    <ul>
+      <li><strong>強気4,140万指値の勝ち筋</strong>：920万ネゴを呑んだ売主の事情（資金繰り・III/V/VI連鎖）があるなら、<strong>さらに660万＝計1,580万ネゴで勝負する価値あり</strong>。公的路線価という反論不能な根拠。<strong>打率は低いが（体感20%）、通れば v5満額クリア物件</strong></li>
+      <li><strong>代替路線</strong>：「このエリアで路線価10.5万スタートの中古戸建・築古アパートで<strong>利回り9.0%以上・積算80%以上・リフォーム要の指値物件</strong>が出たら即買い」</li>
+      <li><strong>情報収集アクション</strong>：ベレガンスIII/V/VIの販売進捗を2週間おきにチェック。売主事情が確定したら<strong>4,140万指値を正式発射</strong>する準備を整える</li>
+    </ul>
+
+    <p style="margin-top:12px;padding:8px 12px;background:#f0f6ff;border-left:4px solid #3b7fe0;">
+      <strong>ハルトのひとこと</strong>：「<em>路線価の誤認識は僕の確認不足。32万と10.5万で積算が1,700万も動くとは…現場スクショ確認の重要性を痛感しました。でも可能性はまだある！4,140万なら土地担保も利回りも勝てる。千三つ万八、諦めない！</em>」
+    </p>
+  </div>
+
+  <div class="card ryo">
+    <h2>🧐 リョウ（DD）— rev3：路線価訂正により積算NG転落・融資リスク急浮上</h2>
+
+    <p class="warn"><strong>⚠️ rev2訂正</strong>: 路線価32.0万円/㎡は誤認識でした。正しくは <strong>105D＝10.5万円/㎡</strong>（借地権割合D 60%）。積算評価は 4,433万 → <strong>約2,739万</strong>（▲1,694万）に下方修正され、4,800万価格に対する積算比率は 92.4% → <strong>57.1%</strong>となります。ちょっと待ってください、これは融資組成の前提が崩れます。</p>
+
+    <h3>積算57%が銀行実務で何を意味するか</h3>
+    <ul>
+      <li><strong>オリックス（フルローン100%想定）</strong>: 独自の収益還元＋積算ミックス算定が基本だが、積算57%水準は「表の担保掛目」として極めて厳しい。<span class="warn">フルローン承認の難易度は rev2 想定から大幅上昇</span>。収益面でカバーできても、担保評価での減額査定（例：4,800万→4,200万まで）発生の可能性</li>
+      <li><strong>神奈川銀行90%（信金・銀行系）</strong>: 路線価準拠の積算評価をより厳格に適用。<span class="warn">残債保全の観点から融資額引き締め、または金利上乗せ・期間短縮の条件付与可能性</span>。最悪のケースは融資NG回答</li>
+      <li><strong>価格4,800万 vs 積算2,739万＝2,061万円のギャップ</strong>: 銀行から見れば「購入即・含み損2,061万円で売却すると残債超過」の状態。10年保有で売却する際も、土地評価10.5万円/㎡ベースでは底値の下支えが弱い</li>
+      <li><strong>フルローン＋積算57%の組み合わせ</strong>: 自己資金を積んで積算比率を見せ掛け改善する手も使えない構造。融資特約が実質「融資先ガチャ」に</li>
+    </ul>
+
+    <h3>融資打診前に必ず確認すべき3点（ちょっと待ってください）</h3>
+    <ol>
+      <li><strong>オリックスの積算評価方式</strong>: 独自算定か、路線価準拠か。公庫方式（固定資産税評価額ベース）なら路線価10.5万円の影響を直接受けない可能性あり</li>
+      <li><strong>事前審査打診時に積算評価も申告が必要か</strong>: 銀行側が独自に不動産鑑定を回す場合、こちらが先に数字を出すべきか・黙って任せるべきか戦術が変わる</li>
+      <li><strong>神奈川銀行の評価方式</strong>: 路線価＋α方式か、固定資産税評価額方式か。後者なら路線価の低さは直接影響しないが、前者なら致命的</li>
+    </ol>
+
+    <h3>相続税評価の逆説的検証（買い手側の数少ないメリット）</h3>
+    <ul>
+      <li><span class="ok">✅ プラス側</span>: 将来の相続税評価額が低い＝相続時の節税効果はむしろ大きい。収益不動産を法人（TC Asset Frontier）保有する場合、株式評価額の圧縮にも寄与</li>
+      <li><span class="warn">⚠️ マイナス側</span>: 路線価10.5万円は「市場価値と乖離した割高物件」のサイン。路線価は公示地価の約80%水準なので、逆算すると近隣公示地価は13万円/㎡前後</li>
+      <li><strong>固都税負担</strong>: 固定資産税評価額は路線価と完全連動ではないため、固都税の額は大きく変わらない見込み（rev2の収支試算は維持可）</li>
+      <li><strong>譲渡所得税</strong>: 取得費は購入価格（4,800万）が基準なので路線価変更は無影響</li>
+    </ul>
+
+    <h3>契約条項の追加（rev2の3条項＋2条項＝5条項に拡張）</h3>
+    <ol>
+      <li><strong>（rev2）</strong>完成・引渡し期限の明記＋遅延違約金・解除権</li>
+      <li><strong>（rev2）</strong>ローン特約期限の長期化＋接道・分筆起因の白紙解除条項</li>
+      <li><strong>（rev2）</strong>契約不適合責任＋住宅瑕疵担保保険の付保義務</li>
+      <li class="warn"><strong>（rev3 新規①）土地評価の実地確認後の白紙解除条項</strong>: 「公図・測量図・現地看板・路線価実地確認後、買主が土地評価を適切と判断した時点でローン本申込を開始する」旨を明記</li>
+      <li class="warn"><strong>（rev3 新規②）積算評価起因の融資NG白紙解除条項</strong>: ローン特約の一般的な「融資承認得られずの場合」を拡張し、<strong>「金融機関の担保評価が購入価格の70%を下回ったことを理由とする融資減額・否認」も白紙解除事由に含める</strong>。手付金全額返還を明文化</li>
+    </ol>
+
+    <h3>キャプテンへの確認事項（rev3追加分）</h3>
+    <ol>
+      <li class="warn">近隣類似案件で「路線価10.5万円ベース」で融資が通った実績はあるか（仲介経由で売主・提携銀行にヒアリング）</li>
+      <li class="warn">売主アレップスは過去の同エリア案件で銀行融資実績があるか（提携金融機関リスト・成約銀行の情報開示）</li>
+      <li class="warn">融資NG時の売主側の対応: 手付金返還条件、違約金免除範囲、他の買主探索中の二重契約可否</li>
+    </ol>
+
+    <h3>リスクレベル再判定</h3>
+    <p class="ng"><strong>リスクレベル: 高（rev2「中〜高」から引き上げ）</strong>。rev3で判明した積算57%・担保評価NGは、これまでの価格ネゴ・契約条項・新築リスクとは次元の違う「融資組成そのものが成立しない可能性」という根源的リスク。仮に4,800万で契約合意しても、本審査で担保評価が刺さって減額・NGになれば計画全体が破綻。</p>
+
+    <p><strong>結論</strong>: 融資打診を走らせる前に「オリックス・神奈川銀行の積算評価方式ヒアリング」と「アレップスの過去融資実績ヒアリング」を必ず先行させてください。この2点がNGなら、4,800万でも買付を見送るべきと判断します。契約書には必ず <strong>新規①②の2条項（土地評価実地確認・積算起因白紙解除）</strong> を入れてください。</p>
+  </div>
+
+  <div class="card murata">
+    <h2>👨‍🏫 村田先生（一級建築士・路線価訂正の建築的影響）</h2>
+
+    <p class="section-note">「現場を見ないと断言はできませんが——」路線価が32万→10.5万円/㎡に訂正されたと伺いました。土地の相続税評価であって建築品質そのものには影響しないので、建築面の判断はrev2から基本変わりません。ただ、土地担保が弱い分「建物の長期性能」と「出口」の重みが増すので、その観点で追記いたします。</p>
+
+    <h3>路線価訂正は建築的判断に影響するか？</h3>
+    <ul>
+      <li><strong>建物1,912.7万円の積算は変わらず</strong>: 210,000円/㎡×91.08㎡は新築木造の標準単価。路線価は土地側の数字で、建物の仕様・施工品質とは無関係</li>
+      <li><strong>建築計画条件も変わらず</strong>: 接道・用途地域・建ぺい/容積・前面道路幅員は路線価の高低と連動しない。建築法規上の判断はrev2と同一</li>
+      <li>したがって、<strong>rev2で挙げた「仕様スライドの5項目」「5点書面」の要求はそのまま有効</strong></li>
+    </ul>
+
+    <h3>ただし気になる「なぜこのエリアは路線価が低いのか」</h3>
+    <ul>
+      <li><strong>①住宅地としての需要が相対的に弱い</strong> → 35年間の家賃下落カーブが"並"より厳しい可能性 → 将来の修繕投資（外壁・屋根・給湯器更新）の回収速度が遅くなる</li>
+      <li><strong>②都市計画上の規制が建て替え自由度を縛っている可能性</strong> → 第一種低層住居専用地域・絶対高さ制限・北側斜線など、再建築時の自由度を現地で要確認</li>
+      <li><strong>③接道・間口の地形的ハンデ</strong> → 旗竿・袋地・位置指定道路など、再建築時のコスト増リスク。公図・測量図で確認必須</li>
+    </ul>
+
+    <h3>長期修繕計画 × 出口戦略の観点（新規追記）</h3>
+    <ul>
+      <li><strong>土地素地価値</strong>: 10.5万円/㎡ × 78.77㎡ ≒ <strong>約827万円</strong>（路線価ベース）</li>
+      <li><strong>築30年時点の解体更地化費用</strong>: 木造2階建て約91㎡なら<strong>概算200〜300万円</strong></li>
+      <li><strong>実質の出口残価</strong>: 約500〜600万円</li>
+      <li>「新築木造35年保有・残債ゼロ戦略」の場合、出口は実質"更地売り"前提。土地のポテンシャルで売り抜けるシナリオが、路線価32万想定時より明確にシビア</li>
+    </ul>
+
+    <h3>修繕周期の目安（新築木造・35年保有想定）</h3>
+    <table>
+      <tr><th>部位</th><th>周期</th><th>概算費用</th><th>保有期間中の回数</th></tr>
+      <tr><td>外壁塗装・シーリング打替</td><td>12〜15年</td><td>80〜120万円/回</td><td>2〜3回</td></tr>
+      <tr><td>屋根（スレート/ガルバ）再塗装・葺替</td><td>15〜20年</td><td>50〜150万円</td><td>1〜2回</td></tr>
+      <tr><td>給湯器交換</td><td>10〜15年</td><td>15〜25万円/回</td><td>2〜3回</td></tr>
+      <tr><td>内装（クロス・床）更新</td><td>退去ごと/15年</td><td>30〜50万円</td><td>複数回</td></tr>
+      <tr><td>給排水管の部分補修</td><td>20〜25年</td><td>20〜50万円</td><td>1回</td></tr>
+    </table>
+    <p>35年トータルで<strong>概算400〜600万円</strong>の修繕投資。これを「出口残価500〜600万円」の土地だけで回収する絵になるため、家賃キャッシュフローで修繕費用を積み立てる計画が前提。</p>
+
+    <h3>土地担保が弱い分、建物側で押さえるべき"長期性能"書面</h3>
+    <ol>
+      <li><strong>耐震等級2以上の性能評価書</strong>（口頭「等級2相当」は無効・評価機関名入り原本）</li>
+      <li><strong>省エネ等級4（断熱等性能等級4）以上の性能評価書</strong></li>
+      <li><strong>住宅瑕疵担保責任保険 加入証明書</strong>（10年）＋ 保険法人名明記</li>
+      <li><strong>建築確認済証＋設計図書 最新Rev.の現物</strong>（値下げ前後での仕様スライド有無を書面突合）</li>
+      <li><strong>完成保証＋遅延違約金</strong>（粗利極薄値下げ後の施工遅延・倒産リスクヘッジ）</li>
+    </ol>
+
+    <h3>村田先生の総合所感（rev3）</h3>
+    <ul>
+      <li><strong>建築面の判断はrev2から変わらず</strong>: 仕様書Rev.番号固定・加入証明書・性能評価書の3点必須</li>
+      <li><strong>路線価訂正で重みが増したのは"建物の長期性能"と"出口戦略"</strong>: 土地担保が弱い分、建物側の性能書面（耐震等級2＋省エネ等級4）が35年後の売却時の建物評価を支える生命線</li>
+      <li><strong>現地で必ず確認してほしいこと3点</strong>:<br>
+        ① 用途地域・絶対高さ制限・斜線制限（再建築時の自由度 → 路線価が低い理由の検証）<br>
+        ② 前面道路の幅員と接道長さ（4m未満ならセットバック、2m未満なら再建築不可リスク）<br>
+        ③ 周辺の築古戸建ての実際の取引事例（更地売りの着地価格が路線価通りか、それ以下か）</li>
+      <li><strong>建築士の結論</strong>: 「建物を建てる・引き渡す」観点では買える物件です。ただし、路線価訂正によって"35年後の出口は土地素地500〜600万円"というシビアな絵が見えた以上、保有期間中のキャッシュフローで修繕費と残債を完済できる設計になっているかを、アキ先生の収支計算で必ず再確認してください</li>
+    </ul>
+  </div>
+
+  <div class="card survey">
+    <h2>🗺️ 物件調査（訂正データ反映）</h2>
+    <h3>相続路線価（訂正済）</h3>
+    <p class="warn">10.5万円/㎡（借地権割合 D 60%・chikamap.jp 令和7年分）</p>
+
+    <h3>重ねるハザードマップ</h3>
+    <table>
+      <tr><td>洪水浸水想定</td><td class="ok">✅ 非該当</td></tr>
+      <tr><td>土砂災害警戒区域</td><td class="ok">✅ 非該当</td></tr>
+      <tr><td>津波浸水想定</td><td class="ok">✅ 非該当</td></tr>
+      <tr><td>総合判定</td><td class="ok">問題なし</td></tr>
+    </table>
+
+    <h3>スマサテ賃料査定（前回取得データ継続参照）</h3>
+    <table>
+      <tr><th>部屋</th><th>資料賃料</th><th>査定（礼0）</th><th>乖離</th></tr>
+      <tr><td>1F 1R 20.88㎡ ×2戸</td><td>70,000円</td><td>67,000円</td><td class="warn">+4.5%（やや強気）</td></tr>
+      <tr><td>2F 1K 25.44㎡ ×2戸</td><td>73,000円</td><td>71,000円</td><td>+2.8%（ほぼ適正）</td></tr>
+    </table>
+
+    <p><a class="link-btn suma" href="https://teruyone.github.io/tc-properties/properties/20261213_beregance-inage4_survey.html" target="_blank">🔍 物件調査レポート（前回版）</a>
+       <a class="link-btn dd" href="https://teruyone.github.io/tc-properties/properties/20261213_beregance-inage4_DD.html" target="_blank">📋 DDチェックリスト（前回版）</a></p>
+  </div>
+
+  <div class="card summary">
+    <h2>📝 チーム総合所見（rev3）</h2>
+
+    <h3>総合判断</h3>
+    <p class="ng" style="font-size:1.05em;">「路線価訂正により積算比率が全パターンNGに転落。<strong>見送り確信</strong>。打ち返すなら<strong>4,140万円（強気・v5＋積算両クリア）／ 4,565万円（現実線・積算60%ライン）</strong>の指値が必要。」</p>
+
+    <h3>rev2 → rev3 の判定変化</h3>
+    <table>
+      <tr><th>観点</th><th>rev2</th><th>rev3</th></tr>
+      <tr><td>キャプテン基準最良パターン</td><td class="ok">A×オリックス ◎5/5</td><td class="ng">全パターン 2/5 ❌</td></tr>
+      <tr><td>積算比率</td><td class="ok">92.4%</td><td class="ng">57.1%</td></tr>
+      <tr><td>チーム総合判断</td><td class="warn">見送り継続</td><td class="ng">見送り確信</td></tr>
+      <tr><td>DDリスクレベル</td><td class="warn">中〜高</td><td class="ng">高</td></tr>
+      <tr><td>現実線カウンターオファー</td><td>4,650万</td><td>4,565万</td></tr>
+      <tr><td>強気カウンターオファー</td><td>4,140万</td><td>4,140万（主軸に昇格）</td></tr>
+    </table>
+
+    <h3>最大リスク（rev3改訂）</h3>
+    <ol>
+      <li class="ng"><strong>積算担保NGによる融資NG可能性</strong>: オリックス・神奈川銀とも積算57%水準は担保評価減額・融資条件引き締めのトリガー。本審査で刺さる可能性</li>
+      <li><strong>市場価値と路線価の乖離</strong>: 路線価10.5万は「市場価値と乖離した割高物件」のサイン。10年後出口でも買い手は同じ路線価を見て指値してくる</li>
+      <li><strong>長期保有での出口設計困難</strong>: 築22年で建物ゼロ評価＝土地値827万に収束。「売りたい時に売れない」構造</li>
+    </ol>
+
+    <h3>推奨アクション（rev3）</h3>
+    <ol>
+      <li><strong>見送り方針確定</strong>: 現行4,800万/4,950万は全パターンNG。土橋様（アレップス）への見送り返信準備</li>
+      <li><strong>強気指値4,140万円を打診</strong>（オプション・勝率20%体感）: 公的路線価10.5万を根拠に「積算担保NG」「v5基準未達」の2点を伝えて降りる余地を作る</li>
+      <li><strong>情報モニタリング継続</strong>: ベレガンスIII/V/VIの販売進捗を2週間おきにチェック。売主事情が確定したら指値再発射</li>
+      <li><strong>契約条項の事前準備</strong>（打診する場合）: リョウ提案の5条項（特に新規①土地評価実地確認・新規②積算起因白紙解除）</li>
+      <li><strong>代替物件への注力</strong>: 稲毛小仲台エリアで路線価10.5万帯・築古木造アパート・利回り9%以上・積算80%以上の指値物件探索</li>
+    </ol>
+
+    <h3>キャプテンへの確認事項（最優先）</h3>
+    <ol>
+      <li><strong>見送り方針でよろしいか</strong>（アキ・ハルト・リョウ・村田先生 全員一致で見送り推奨）</li>
+      <li><strong>強気指値4,140万を打診するか</strong>（勝率20%体感・通れば v5満額クリア）</li>
+      <li>オリックス・神奈川銀行の積算評価方式ヒアリング実施の可否</li>
+      <li>chikamap路線価の照合プロセス改善を memory に追記（再発防止）</li>
+    </ol>
+  </div>
+
+  <div style="text-align:center;color:#78909c;font-size:12px;padding:12px;">
+    © TC Capitals 不動産仕入部 ／ 作成: ハルト・リョウ・アキ・村田先生 ／ 2026-12-13 rev3（路線価訂正版）
+  </div>
+</div>
+</body>
+</html>
