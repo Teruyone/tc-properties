@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>ベレガンス稲毛Ⅴ 物件精査レポート — 不動産仕入部</title>
+<style>
+  body{font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:#f6f8fa;margin:0;color:#263238;line-height:1.7;}
+  .wrap{max-width:1050px;margin:0 auto;padding:24px;}
+  header.main{background:#1a237e;color:#fff;padding:28px 32px;border-radius:10px 10px 0 0;}
+  header.main h1{margin:0 0 6px 0;font-size:24px;}
+  header.main .meta{opacity:.9;font-size:13px;}
+  .card{background:#fff;padding:20px 24px;margin-bottom:18px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.06);}
+  .card h2{margin-top:0;padding-bottom:10px;border-bottom:3px solid;font-size:18px;}
+  .card h3{margin-top:18px;}
+  .haruto h2{color:#ef6c00;border-color:#ef6c00;}
+  .ryo h2{color:#1565c0;border-color:#1565c0;}
+  .aki h2{color:#2e7d32;border-color:#2e7d32;}
+  .murata h2{color:#6d4c41;border-color:#6d4c41;}
+  .survey h2{color:#00838f;border-color:#00838f;}
+  .summary h2{color:#1a237e;border-color:#1a237e;}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13px;}
+  table th,table td{padding:7px 10px;border:1px solid #cfd8dc;text-align:left;}
+  table th{background:#eceff1;color:#37474f;}
+  .ok{color:#2e7d32;font-weight:700;}
+  .ng{color:#c62828;font-weight:700;}
+  .warn{color:#e65100;font-weight:700;}
+  ul{padding-left:22px;margin:8px 0;}
+  li{margin-bottom:4px;}
+  .banner{background:#ffebee;border:2px solid #b71c1c;color:#b71c1c;padding:12px 16px;border-radius:8px;margin-bottom:16px;font-weight:700;}
+  .banner-warn{background:#fff8e1;border:2px solid #f57f17;color:#e65100;padding:12px 16px;border-radius:8px;margin-bottom:16px;font-weight:700;}
+  .banner-info{background:#e3f2fd;border:2px solid #1565c0;color:#0d47a1;padding:12px 16px;border-radius:8px;margin-bottom:16px;}
+  .link-btn{display:inline-block;background:#1a237e;color:#fff !important;padding:8px 14px;border-radius:6px;text-decoration:none;font-size:13px;margin:4px 6px 4px 0;}
+  .link-btn.suma{background:#00838f;}
+  .link-btn.ig{background:#2e7d32;}
+  .link-btn.ig2{background:#558b2f;}
+  .link-btn.dd{background:#1565c0;}
+  .link-btn.tg{background:#6a1b9a;}
+  .kv{display:grid;grid-template-columns:140px 1fr;gap:4px 12px;font-size:14px;}
+  .kv dt{color:#546e7a;}
+  .kv dd{margin:0;}
+  .section-note{font-size:13px;color:#607d8b;}
+  .scenario-ng{background:#ffebee;color:#b71c1c;font-weight:700;}
+  .diff-box{background:#fff3cd;border-left:6px solid #ff6b00;padding:12px 16px;margin:16px 0;}
+</style>
+</head>
+<body>
+<!-- TC Link Bar -->
+<div id="tc-link-bar" style="position:fixed;top:0;left:0;right:0;z-index:999;background:#1a237e;color:#fff;display:flex;gap:8px;padding:8px 16px;box-shadow:0 2px 6px rgba(0,0,0,0.2);flex-wrap:wrap;">
+<a href="https://teruyone.github.io/tc-properties/properties/20261219_beregance-inage5_DD.html" target="_blank" style="background:#fff;color:#1a237e;padding:5px 12px;border-radius:4px;font-size:12px;font-weight:700;text-decoration:none;">📋 DDリスト</a><a href="https://teruyone.github.io/tc-properties/ig-sheet/?price=5640&ltvInput=100&ltvRatio=100&costsRate=4&loanTerm=35&intRate=2.6&grossYield=6.00&floorArea=86.94&effectRate=100&vacancyRate=5&parkVacancy=5&parkingUnit=0&parkingCnt=0&otherIncome=0&rentDecline=1&mgmtRate=5&bmUnit=200&utilUnit=50&buildUnit=550000&insurRate=0.3&taxRate=7&repairRate=0.1&restoreUnit=5000&turnover=25&adMonths=1&otherExpense=0&buildAge=0&taxRateIncome=20&pi_price_inp=5640&pi_age_inp=0&pi_yield_inp=6.00&pi_area_inp=86.94&pi_rooms_inp=4&ik_land_area=77.9&ik_route_price=10.5&ik_correction=1.00&ik_multiplier=1.00&ik_land_direct=0&ik_build_direct=0&buildRatio=70&ik_deteri_grade=3&_repayMode=%E5%85%83%E5%88%A9%E5%9D%87%E7%AD%89&_addr=%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E7%A8%B2%E6%AF%9B%E5%8C%BA%E5%B0%8F%E4%B8%AD%E5%8F%B0%E7%94%BA661%E7%95%AA3%2C4" target="_blank" style="background:#e8f5e9;color:#2e7d32;padding:5px 12px;border-radius:4px;font-size:12px;font-weight:700;text-decoration:none;margin-left:4px;">📊 IG+【資料賃料】</a><a href="https://teruyone.github.io/tc-properties/ig-sheet/?price=5640&ltvInput=100&ltvRatio=100&costsRate=4&loanTerm=35&intRate=2.6&grossYield=6.04&floorArea=86.94&effectRate=100&vacancyRate=5&parkVacancy=5&parkingUnit=0&parkingCnt=0&otherIncome=0&rentDecline=1&mgmtRate=5&bmUnit=200&utilUnit=50&buildUnit=550000&insurRate=0.3&taxRate=7&repairRate=0.1&restoreUnit=5000&turnover=25&adMonths=1&otherExpense=0&buildAge=0&taxRateIncome=20&pi_price_inp=5640&pi_age_inp=0&pi_yield_inp=6.04&pi_area_inp=86.94&pi_rooms_inp=4&ik_land_area=77.9&ik_route_price=10.5&ik_correction=1.00&ik_multiplier=1.00&ik_land_direct=0&ik_build_direct=0&buildRatio=70&ik_deteri_grade=3&_repayMode=%E5%85%83%E5%88%A9%E5%9D%87%E7%AD%89&_addr=%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E7%A8%B2%E6%AF%9B%E5%8C%BA%E5%B0%8F%E4%B8%AD%E5%8F%B0%E7%94%BA661%E7%95%AA3%2C4" target="_blank" style="background:#f1f8e9;color:#33691e;padding:5px 12px;border-radius:4px;font-size:12px;font-weight:700;text-decoration:none;margin-left:4px;">📊 IG+【スマサテ賃料】</a><a href="https://teruyone.github.io/tc-properties/tamagawa-analysis/20261219_beregance-inage5_TG.html" target="_blank" style="background:#fff3e0;color:#e65100;padding:5px 12px;border-radius:4px;font-size:12px;font-weight:700;text-decoration:none;margin-left:4px;">📈 玉川式</a><a href="https://teruyone.github.io/tc-properties/properties/20261219_beregance-inage5_survey.html" target="_blank" style="background:#e3f2fd;color:#0d47a1;padding:5px 12px;border-radius:4px;font-size:12px;font-weight:700;text-decoration:none;margin-left:4px;">🔍 物件調査</a>
+</div>
+<div style="margin-top:48px;">
+
+<div class="wrap">
+  <header class="main">
+    <h1>ベレガンス稲毛Ⅴ 物件精査レポート</h1>
+    <div class="meta">精査日: 2026-12-19 ／ TC Capitals 不動産仕入部（ハルト・リョウ・アキ・村田先生）</div>
+  </header>
+
+  <div class="banner-info">💡 チーム結論：<strong>見送り推奨</strong>。キャプテン基準5項目中3項目NG。表面利回り6.0%は売主強気の極北。打ち返すなら<strong>4,230万円（▲1,410万・▲25%）</strong>の強気指値が必要。</div>
+  <div class="banner-warn">⚠️ 路線価確認要請：chikamap自動検出12.0万円/㎡だが、<strong>隣接IV rev3でキャプテンスクショ照合済の10.5万円/㎡（105D）</strong>を安全サイド採用。Vの前面道路でもIVと同一道路ならIV実測値10.5万円/㎡で確定。</div>
+
+  <div class="card">
+    <h2 class="summary">物件サマリー</h2>
+    <dl class="kv">
+      <dt>物件名</dt><dd>ベレガンス稲毛Ⅴ（Baielegance V・商標登録名）</dd>
+      <dt>所在</dt><dd>千葉県千葉市稲毛区小中台町661番3,4（分筆登記申請中）</dd>
+      <dt>交通</dt><dd>JR総武線「稲毛」駅 徒歩15分（実測1,196m）</dd>
+      <dt>価格</dt><dd>5,640万円（消費税込）</dd>
+      <dt>構造・築</dt><dd>木造2階建・新築（令和9年3月中旬完成予定）</dd>
+      <dt>延床面積</dt><dd>86.94㎡（1F 43.47㎡／2F 43.47㎡）</dd>
+      <dt>土地面積</dt><dd>77.90㎡＋私道持分1/3（セットバック済）</dd>
+      <dt>戸数</dt><dd>4戸（全戸1K）：C101/C102=20.08㎡、C201/C202=22.56㎡</dd>
+      <dt>取引態様</dt><dd>売主（株式会社ベイシティコンサルティング）／仲介手数料0%</dd>
+      <dt>路線価</dt><dd class="warn">10.5万円/㎡（D 60%・chikamap.jp 令和7年分・IV rev3確定値を安全採用／chikamap自動検出12.0万円は前面道路要照合）</dd>
+      <dt>用途地域</dt><dd>第一種中高層住居専用地域／建ぺい60%・容積160%</dd>
+      <dt>ハザード</dt><dd class="ok">洪水・土砂・津波・内水氾濫すべて非該当 ✅（問題なし）</dd>
+      <dt>想定賃料</dt><dd>資料=月282,000円（年338.4万）／ スマサテ礼金0=月284,000円（年340.8万・乖離▲0.7%ほぼ一致）</dd>
+      <dt>特記</dt><dd>劣化対策等級3（最高等級）取得／1F2F共シャッター付／アレップス管理3.0%</dd>
+    </dl>
+  </div>
+
+  <div class="card">
+    <h2 class="summary">キャプテン基準 v5 判定</h2>
+    <table>
+      <tr><th>項目</th><th>基準</th><th>Vの実測</th><th>判定</th></tr>
+      <tr><td>築年数</td><td>10年以内</td><td>新築（令和9年3月完成）</td><td class="ok">✅</td></tr>
+      <tr><td>価格</td><td>1億円以内</td><td>5,640万円</td><td class="ok">✅</td></tr>
+      <tr><td>表面利回り</td><td>8.0%以上（v5）</td><td>6.00%（資料）／6.04%（スマサテ）</td><td class="ng">❌ ▲2.0pt</td></tr>
+      <tr><td>エリア</td><td>一都三県・16号内側</td><td>千葉市稲毛区（16号内側）</td><td class="ok">✅</td></tr>
+      <tr><td>構造</td><td>木造/軽量鉄骨</td><td>木造2階建・劣化等級3</td><td class="ok">✅</td></tr>
+      <tr><td>CF率</td><td>1.0%以上</td><td>オリックス0.24%／神奈川0.87%</td><td class="ng">❌</td></tr>
+      <tr><td>CCR</td><td>15%以上</td><td>オリックス5.89%／神奈川6.23%</td><td class="ng">❌</td></tr>
+      <tr><td>積算比率</td><td>60%以上</td><td>51.5%（土地818+建物2,087＝2,905万）</td><td class="ng">❌</td></tr>
+      <tr><td>ハザード</td><td>レッドゾーン・浸水2m非該当</td><td>すべて非該当</td><td class="ok">✅</td></tr>
+      <tr><td>10年目税引後IRR</td><td>≥25%</td><td>玉川式TGブラウザで要確認</td><td class="warn">⚠️</td></tr>
+    </table>
+    <p class="section-note">※ キャプテン基準 v5（2026-06-28）: 築10年・1億・<strong>利回り8.0%</strong>・16号内側。IV（7.15%）より1.15pt低く、同条件案件としては売主価格設定が強気すぎる水準。</p>
+  </div>
+
+  <div class="card survey">
+    <h2>🗺️ 路線価・ハザードマップ・スマサテ査定（ハルト調査）</h2>
+
+    <h3>相続路線価</h3>
+    <ul>
+      <li><strong>採用値: 10.5万円/㎡（借地権割合D=60%）</strong> ← 隣接IV rev3でキャプテンスクショ照合済</li>
+      <li>chikamap自動検出: 12.0万円/㎡（D=60%）← 周辺路線価の誤検出可能性あり</li>
+      <li><strong>⚠️ キャプテンへのお願い: chikamap.jpを開いて、ベレガンスⅤ（661番3・4）の前面道路直上の表示をスクショ照合してください</strong></li>
+      <li>IV rev3で判明した事故: chikamap最多検出値32万（320C）だったが、前面道路直上は10.5万（105D）だった。スクショ照合で1,694万円の過大評価を訂正</li>
+      <li>IVと同じ南側公道3.3mに接道しているため、同値10.5万円/㎡の可能性が極めて高いが照合必須</li>
+    </ul>
+
+    <h3>重ねるハザードマップ</h3>
+    <table>
+      <tr><th>種別</th><th>結果</th></tr>
+      <tr><td>洪水浸水想定</td><td class="ok">✅ 非該当</td></tr>
+      <tr><td>土砂災害警戒区域</td><td class="ok">✅ 非該当（レッドゾーン・イエローゾーン共に非該当）</td></tr>
+      <tr><td>津波浸水想定</td><td class="ok">✅ 非該当</td></tr>
+      <tr><td>内水氾濫</td><td class="ok">✅ 非該当</td></tr>
+      <tr><td>液状化危険度</td><td class="warn">⚠️ 確認不可（別途地盤調査推奨）</td></tr>
+      <tr><td><strong>総合判定</strong></td><td class="ok"><strong>✅ 問題なし</strong></td></tr>
+    </table>
+    <p class="section-note">座標: 北緯35.646549° 東経140.092834° ／ 標高13.3m（DEM5A）／ 出典: 国土交通省・国土地理院「重ねるハザードマップ」</p>
+
+    <h3>スマサテ賃料査定（自動取得）</h3>
+    <table>
+      <tr><th>部屋</th><th>間取・㎡</th><th>礼金0月額</th><th>礼金1月額</th><th>礼金2月額</th><th>資料記載</th></tr>
+      <tr><td>C101</td><td>1K・20.08㎡・1F</td><td>70,000円</td><td>67,000円</td><td>64,000円</td><td>70,000円</td></tr>
+      <tr><td>C102</td><td>1K・20.08㎡・1F</td><td>70,000円</td><td>67,000円</td><td>64,000円</td><td>70,000円</td></tr>
+      <tr><td>C201</td><td>1K・22.56㎡・2F</td><td>72,000円</td><td>69,000円</td><td>66,000円</td><td>71,000円</td></tr>
+      <tr><td>C202</td><td>1K・22.56㎡・2F</td><td>72,000円</td><td>69,000円</td><td>66,000円</td><td>71,000円</td></tr>
+      <tr><th>合計</th><th></th><th>284,000円</th><th>272,000円</th><th>260,000円</th><th>282,000円</th></tr>
+    </table>
+    <p><strong>乖離判定: 資料賃料282,000円 vs スマサテ礼金0査定284,000円 = ▲0.7%（ほぼ一致・<span class="ok">賃料設定適正</span>）</strong></p>
+    <p>スマサテ標準賃料: 68,000円/戸 ／ 単価: 3,471円/㎡・11,473円/坪</p>
+    <p>查定URL: <a href="https://owners.sumasate.jp/assessment_results/636587" target="_blank">https://owners.sumasate.jp/assessment_results/636587</a></p>
+  </div>
+
+  <div class="card haruto">
+    <h2>👨 ハルト（エリア・利回り分析）</h2>
+
+    <h3>結論：見送り確信（IVより強度アップ）。買付発射なら 4,230万円（▲1,410万・▲25%）が必要</h3>
+
+    <h3>エリア評価</h3>
+    <ul>
+      <li>千葉市稲毛区小仲台町。稲毛駅徒歩15分（実測1,196m）→ <strong>駅徒歩15分は稲毛エリアで空室率ワースト層（15〜18%）</strong></li>
+      <li>小仲台町は再開発恩恵エリアから外れる（恩恵は海浜幕張・幕張ベイパーク側）</li>
+      <li>千葉大・敬愛大・放送大あり → 単身1K需要は一定水準あるが駅近物件と競合負けしやすい</li>
+      <li>稲毛駅徒歩10分以内＝月5.8〜6.5万円、徒歩15分超＝月5.0〜5.8万円が相場感</li>
+    </ul>
+
+    <h3>表面利回り6.0%の相場感</h3>
+    <table>
+      <tr><th>市場区分</th><th>新築アパート利回り相場</th><th>Vの立ち位置</th></tr>
+      <tr><td>全国平均</td><td>8.0〜8.5%</td><td class="ng">▲2.0〜2.5pt</td></tr>
+      <tr><td>一都三県平均</td><td>6.89%</td><td class="ng">▲0.89pt</td></tr>
+      <tr><td>千葉県（市街地）</td><td>7.0〜7.5%</td><td class="ng">▲1.0〜1.5pt</td></tr>
+      <tr><td>キャプテン基準 v5</td><td>8.0%以上</td><td class="ng">▲2.0pt ❌</td></tr>
+      <tr><td>隣接物件IV（同条件）</td><td>7.15%（4,800万時）</td><td class="ng">▲1.15pt</td></tr>
+    </table>
+
+    <h3>必要指値の逆算（買付発射ライン）</h3>
+    <table>
+      <tr><th>到達基準</th><th>必要価格</th><th>対5,640万 差</th></tr>
+      <tr><td>v5(8.0%) × スマサテ月284,000円</td><td>4,260万円</td><td>▲1,380万（▲24.5%）</td></tr>
+      <tr><td><strong>v5(8.0%) × 資料賃料月282,000円</strong></td><td><strong>4,230万円</strong></td><td><strong>▲1,410万（▲25.0%）</strong></td></tr>
+      <tr><td>旧基準(7.1%) × 資料賃料</td><td>4,770万円</td><td>▲870万（▲15.4%）</td></tr>
+      <tr><td>積算60%ライン（2,905万÷0.6）</td><td>4,842万円</td><td>▲798万（▲14.1%）</td></tr>
+    </table>
+
+    <h3>Vの致命的な点</h3>
+    <ol>
+      <li><strong>利回り6.0%は売主強気の極北</strong>。IV（7.15%）より1.15pt低い同条件案件を同じ業者が並べている → IVを売るための捨て駒 or 賃料査定ミスの可能性</li>
+      <li><strong>積算評価がIVより劣化</strong>: 土地818万+建物2,087万＝2,905万。積算比率 <span class="ng">51.5%</span>（IV rev3の57.1%よりさらに悪い）</li>
+      <li><strong>1K×4の単層構成</strong>はIV（1R×2＋1K×2）より入居者ミックス的に弱い。空室時の家賃下落圧力が強い</li>
+    </ol>
+
+    <h3>ハルトひとこと</h3>
+    <p>V単独で見ると正直IVより魅力薄です。隣地・同業者・同条件でIVより▲1.15pt低い利回りを出してきた時点で、売主の価格設定が「IVを売るための当て馬」の香り。<strong>IVに集中、Vは静観。4,230万まで下がってきたら即発射</strong>がハルトの推し動きです。</p>
+  </div>
+
+  <div class="card ryo">
+    <h2>👨 リョウ（DD）</h2>
+    <p><a class="link-btn dd" href="#dd-link">📋 入力済みDDチェックリスト（HTML）</a></p>
+
+    <h3>🚩 最大リスクフラグ（🔴絶対確認）</h3>
+    <ol>
+      <li><strong>既存抵当権2,800万円（SBIエステートファイナンス・損害金19.8%）</strong>
+        <ul>
+          <li>令和8年8月31日設定（古橋不動産→ベイシティ引き継ぎ）</li>
+          <li>決済時に全額返済・抵当権抹消が必須</li>
+          <li>対処: 契約書に「決済時抵当権抹消」を特約として明記。司法書士齋藤先生に抹消確認を同時履行で依頼</li>
+          <li>★最大リスク: 売主が決済金で返済する流れになるため、売主の信用力チェック必須</li>
+        </ul>
+      </li>
+      <li><strong>分筆登記申請中（661番3,4）</strong>
+        <ul>
+          <li>661番全体264.18㎡から77.90㎡を分筆する手続きが進行中</li>
+          <li>契約書に「分筆登記完了を所有権移転の前提条件」と明記</li>
+          <li>分筆が遅れると決済がズレる → 融資実行日・引渡し日に影響する可能性</li>
+        </ul>
+      </li>
+      <li><strong>売主の所有期間が極端に短い（令和8年8月31日取得→即転売）</strong>
+        <ul>
+          <li>古橋不動産→ベイシティへ3か月前に売買</li>
+          <li>業者間転売の典型。仕入れ値と現価格の差が大きければキャプテン側で割高の可能性</li>
+          <li>対処: ベイシティの仕入れ値（登記簿の売買価額）を推定し、転売幅を確認</li>
+        </ul>
+      </li>
+    </ol>
+
+    <h3>🟡 収支精査レベル</h3>
+    <ul>
+      <li>徒歩15分（実測1,196m）→ キャプテン基準「徒歩10分以内」から外れる</li>
+      <li>満室想定利回り6.0% → キャプテン基準8.0%を2.0%下回る</li>
+      <li>棟ネット代未定・表示登記費用約90,000円別途・水道加入金392,800円別途</li>
+      <li>町内会費 現在確認中 → 月額経費に反映漏れ注意</li>
+    </ul>
+
+    <h3>❓ 未確認・要入手</h3>
+    <ul>
+      <li>建築確認済証（発行時期・確認番号・建築主）</li>
+      <li>売主ベイシティの会社履歴事項証明書（信用調査用）</li>
+      <li>隣地所有者との境界確認書・境界標写真</li>
+      <li>私道（セットバック部分10.64㎡）の持分1/3についての通行掘削承諾書</li>
+      <li>水道管引込状況（13mm県水4個計392,800円の内訳）</li>
+      <li>棟ネット代の金額・契約先</li>
+      <li>町内会費の月額</li>
+    </ul>
+
+    <h3>リョウの総合判定</h3>
+    <p>リスクレベル: <strong class="warn">中（★既存抵当権と分筆登記次第では高）</strong></p>
+    <p>新築・売主取引・劣化等級3・auじぶん銀行適合という構造は良好。ただし表面利回り6.0%はキャプテン基準を2.0%下回っており、積算評価と路線価の裏取りが取れなければNG判定になる可能性大。最大の懸念は「既存抵当権2,800万の抹消」と「分筆登記の完了時期」。この2点は契約書特約で担保しない限り、決済トラブルのリスクがあります。</p>
+  </div>
+
+  <div class="card aki">
+    <h2>👩 アキ（IG+収支計算 + 玉川式）</h2>
+    <p>
+      <a class="link-btn ig" href="#ig-link">📊 IG+【資料賃料版】</a>
+      <a class="link-btn ig2" href="#ig2-link">📊 IG+【スマサテ賃料版】</a>
+      <a class="link-btn tg" href="#tg-link">📈 玉川式TGシート</a>
+    </p>
+
+    <h3>収益（資料賃料・月額282,000円ベース）</h3>
+    <ul>
+      <li>満室収入: 3,384,000円/年 → 実収入（空室5%控除）: 3,214,800円</li>
+      <li>費用合計: ▲625,907円（PM 160,740円／BM 63,118円／共用水光熱15,780円／火災保険43,394円／固都税225,036円／修繕14,465円／原状回復32,874円／募集AD 70,500円）</li>
+      <li><strong>NOI: 2,588,893円（NOI利回り4.59%）</strong></li>
+    </ul>
+
+    <h3>ローン試算 2パターン（資料賃料ベース）</h3>
+    <table>
+      <tr><th>項目</th><th>オリックス 100%・2.6%・35年</th><th>神奈川銀行 90%・2.25%・35年</th></tr>
+      <tr><td>借入額</td><td>5,640万円</td><td>5,076万円</td></tr>
+      <tr><td>自己資金</td><td>225.6万円（諸費用のみ）</td><td>789.6万円（頭金10%＋諸費用4%）</td></tr>
+      <tr><td>年間返済</td><td>▲2,455,955円</td><td>▲2,096,814円</td></tr>
+      <tr><td>CF</td><td class="ng">132,938円</td><td class="ng">492,080円</td></tr>
+      <tr><td>CF率</td><td class="ng">0.24%</td><td class="ng">0.87%（惜しい）</td></tr>
+      <tr><td>返済比率</td><td>76.4%</td><td>65.2%</td></tr>
+      <tr><td>CCR</td><td class="ng">5.89%</td><td class="ng">6.23%</td></tr>
+    </table>
+
+    <h3>スマサテ賃料版（月額284,000円・礼金0ベース）</h3>
+    <ul>
+      <li>NOI: 2,608,457円（NOI利回り4.62%）</li>
+      <li>オリックス: CF 152,502円 / CF率0.27% / CCR 6.76%</li>
+      <li>神奈川: CF 511,644円 / CF率0.91% / CCR 6.48%</li>
+      <li>資料賃料とスマサテで差は+0.7%のみ、ほぼ同等</li>
+    </ul>
+
+    <h3>積算評価</h3>
+    <ul>
+      <li>建物: 2,086.56万円（劣化等級3・24万/㎡×86.94㎡×残存1.0）</li>
+      <li>土地: 817.95万円（路線価10.5万/㎡×77.90㎡）</li>
+      <li><strong>積算合計: 2,904.51万円（積算比率51.5%）</strong></li>
+      <li>※ chikamap検出12.0万/㎡で再計算すると土地934.8万・積算合計3,021.4万・積算比率53.6%（キャプテン照合要）</li>
+    </ul>
+
+    <h3>税引後CF（新築・残存耐用年数22年）</h3>
+    <ul>
+      <li>減価償却: 1,794,545円（建物70%÷22年）</li>
+      <li>→ NOIをほぼ完全相殺するため、初年度〜数年間は課税所得0円</li>
+      <li>→ 税負担なし＝CFがそのまま税引後CFになる期間が続く</li>
+      <li>⚠️ 減価償却が切れる22年目以降はデッドクロス警戒域</li>
+    </ul>
+
+    <h3>10年目税引後IRR確認（要ブラウザ）</h3>
+    <p>玉川式TGシートをブラウザで開いて「10年」行のIRR確認必要。キャプテン基準 ≥25%。</p>
+
+    <h3>アキひとこと</h3>
+    <p>正直に言います。IV rev3と全く同じ構図です。表面6.00%は劣化等級3込の高品質新築としても、CF率・CCR・積算比率の全てがキャプテン基準を下回り、特にCF率は神奈川でも0.87%で1%割れ。救いは3つ：①スマサテ査定と資料賃料が▲0.7%のほぼ完全一致、②新築劣化等級3のため耐用年数22年フル取得、③固都税目標225,036円と玉川式検算223,023円で0.9%内の高精度。キャプテン基準の判断は「3棟目以降・利回り8%」の新ルールに照らすと手が出ない水準です。</p>
+  </div>
+
+  <div class="card murata">
+    <h2>👨 村田先生（建築士コメント）</h2>
+
+    <h3>建築的評価：<span class="ok">買える物件</span></h3>
+    <p>現場を見ないと断言はできませんが、劣化対策等級3取得は新築木造アパートとして上位1〜2割の品質設計。2000年基準＋2025年省エネ基準下での新築で、法令遵守面は過去最も厳しい時代の建物になります。</p>
+
+    <h3>構造・耐震</h3>
+    <ul>
+      <li>資料「木造枠組在来工法」の表記揺れ注意 → 枠組壁工法（ツーバイ）か在来軸組かを壁量計算書・N値計算書・プレカット図で確定要</li>
+      <li>完成1年3ヶ月先。2025年省エネ基準義務化後の設計で、接合部金物・耐力壁配置・基礎は最新規制下 → 安心材料</li>
+      <li>延床86.94㎡で建築面積43.47㎡/階、建ぺい56%・容積率109%（160%枠内）→ 法令余力あり</li>
+      <li><strong>耐震等級の書面化を要求</strong>（劣化対策等級3取得＝耐震等級取得ではない）</li>
+    </ul>
+
+    <h3>劣化対策等級3の意味</h3>
+    <ul>
+      <li>通常想定される自然条件下で3世代（概ね75〜90年）、構造躯体がもつと評価される最高等級</li>
+      <li>基礎高さ400mm以上、床下換気、防腐防蟻処理、外壁通気構法、小屋裏換気を要求</li>
+      <li>⚠️ <strong>設計評価であって施工品質を保証しない</strong>。性能評価書の原本（評価機関名入り）を引渡し時に必ず受領</li>
+    </ul>
+
+    <h3>修繕リスク（新築0〜20年視点）</h3>
+    <ul>
+      <li>0〜5年: 大規模修繕不要。初期不具合は半年〜1年以内に集中（瑕疵担保範囲内）</li>
+      <li>5〜10年: 給湯器初回交換（4戸×15万＝60万）、外壁シーリング打替（30〜50万）</li>
+      <li>10〜20年: 外壁塗装80〜120万、屋根塗装50〜80万、給湯器全4台交換60〜75万</li>
+      <li>⇒ <strong>家賃収入の5〜7%を修繕積立に回す設計</strong>を収支に組み込み推奨</li>
+    </ul>
+
+    <h3>法令・規制上の留意点</h3>
+    <ul>
+      <li><strong>天空率適用（道路斜線）</strong>: 違法ではないが、将来の建替え時に同じボリュームが確保できる保証なし。35年保有→建替えシナリオで「再建築時のボリューム減」を織り込む必要</li>
+      <li><strong>分筆登記申請中</strong>: 分筆完了＋地積確定測量図を引渡し条件に明記</li>
+      <li><strong>接道3.3m＋セットバック済</strong>: セットバック部分が公道扱いか私道負担のままか要現地確認</li>
+      <li><strong>私道持分1/3</strong>: 給排水管の更新時の掘削承諾書を引渡し時に全持分権者から取得</li>
+    </ul>
+
+    <h3>現地で必ず確認してほしいこと</h3>
+    <ol>
+      <li>隣接IVの現物視察（同じユーフラット工房・同じ仕様。IVの仕上がりがVの品質予想の最大の手がかり）</li>
+      <li>前面道路3.3mの実測とセットバック線の現地確認</li>
+      <li>私道部分の現況（道路としての維持管理ルール・掘削承諾の実現性）</li>
+      <li>661番の分筆状況の現地確認（Ⅳとの境界杭・地積77.90㎡の整合）</li>
+      <li>隣地側のセットバック・建物配置（天空率適用物件は隣地建物の影響を受けやすい）</li>
+    </ol>
+
+    <h3>引渡し時に必ず受領すべき書面（7点）</h3>
+    <ol>
+      <li>劣化対策等級3の性能評価書（評価機関名入り原本）</li>
+      <li>耐震等級2以上の性能評価書（別途取得要請）</li>
+      <li>省エネ等級4以上の性能評価書（2025年基準対応）</li>
+      <li>住宅瑕疵担保責任保険 加入証明書（10年）＋保険法人名</li>
+      <li>建築確認済証＋設計図書 最新Rev.の現物</li>
+      <li>完成保証＋遅延違約金条項</li>
+      <li>地積測量図（分筆完了後）＋境界確認書＋私道通行・掘削承諾書</li>
+    </ol>
+
+    <h3>村田先生ひとこと</h3>
+    <p>建築的には買える物件です。書面7点を揃えて契約条項に組み込めば、建物側のリスクは管理可能。ただしⅣの精査で指摘した「土地担保評価」「出口戦略」の問題はⅤも同じですので、ハルト・リョウ・アキの数字を見てから最終判断してください。私は建物側の守りは固められます。</p>
+  </div>
+
+  <div class="card">
+    <h2 style="color:#4a148c;border-color:#4a148c;">📋 キャプテンへの確認事項（統合）</h2>
+    <ol>
+      <li><strong>路線価の前面道路照合</strong>: chikamap.jpで661番3,4の前面道路直上の表示をスクショ照合してください（IV rev3と同じ10.5万円/㎡なら確定）</li>
+      <li><strong>既存抵当権2,800万（SBIエステートファイナンス）</strong>の抹消予定日は売主から聞いていますか？決済日との前後関係（同時履行か先行抹消か）</li>
+      <li><strong>分筆登記の完了予定日</strong>は売主から提示されていますか？「分筆完了を所有権移転の前提条件とする特約」を契約書に入れていいですか？</li>
+      <li><strong>ベイシティの仕入れ値（令和8年8月31日の売買価額）</strong>はわかりますか？登記簿謄本の売買価格記載があれば転売幅を検証できます</li>
+      <li><strong>建築確認申請の確認番号・審査中の確認機関（民間or行政）</strong>は聞いていますか？</li>
+      <li><strong>アレップス管理手数料3.0% → 2.75%への値下げ交渉</strong>はIVと一緒に進めますか？</li>
+      <li><strong>玉川式TGの10年目IRR実測値</strong>、ブラウザで開いて教えてください</li>
+      <li><strong>建物比率</strong>: 契約書の建物按分（消費税額から逆算）が判明したら再計算します</li>
+      <li><strong>IV側の滋賀銀行ジャストサポート本審査通過・引渡し完了</strong>を見てからVの指値を検討する戦略でOKですか？</li>
+    </ol>
+  </div>
+
+  <div class="card summary">
+    <h2>🎯 チーム総合所見</h2>
+
+    <h3>総合判断: 🚫 見送り推奨</h3>
+    <p>キャプテン基準 v5（利回り8.0%以上）を2.0pt下回る表面6.0%、CF率0.24〜0.87%、CCR5.89〜6.23%、積算比率51.5%と、収支面の主要4指標が基準未達。新築・劣化等級3・スマサテ賃料ほぼ完全一致・ハザード問題なし等の好材料はあるが、価格設定が「売主強気の極北」であり、現値での発射は非推奨。</p>
+
+    <h3>最大リスク</h3>
+    <ol>
+      <li><strong>既存抵当権2,800万（SBIエステートファイナンス）の抹消トラブル</strong>（売主の信用力次第で決済破綻リスク）</li>
+      <li><strong>分筆登記の未完了</strong>（決済スケジュールのズレ）</li>
+      <li><strong>表面利回り6.0%でCF維持できない体力</strong>（空室1戸でCF赤字転落ライン）</li>
+    </ol>
+
+    <h3>打ち返すならの指値</h3>
+    <ul>
+      <li>強気: <strong>4,230万円</strong>（v5 8.0%×資料賃料クリア・▲1,410万・▲25%）</li>
+      <li>積算60%ライン: 4,842万円（▲798万・▲14.1%）</li>
+      <li>旧基準7.1%: 4,770万円（▲870万・▲15.4%）</li>
+    </ul>
+
+    <h3>次のアクション</h3>
+    <ol>
+      <li><strong>IV側の滋賀銀行本審査通過・引渡し完了を優先</strong>。Vは静観</li>
+      <li>キャプテンに<strong>路線価スクショ照合</strong>を依頼（IV rev3と同じ10.5万確定なら積算51.5%で固定）</li>
+      <li>玉川式TGの10年目IRRをブラウザで確認（≥25%なら再考余地・＜25%なら見送り確定）</li>
+      <li>アレップスの資金繰り（Ⅲ/Ⅵ含むベレガンス全棟の販売動向）をモニタリング</li>
+      <li>4,230万まで下がってきた場合のみ、強気指値で発射検討</li>
+    </ol>
+
+    <h3>打率と勝ち筋</h3>
+    <p>強気指値4,230万の打率は体感<strong>15%以下</strong>。ただし、売主アレップスが<strong>IVで920万ネゴを呑んだ実績</strong>＋<strong>滋賀銀行ジャストサポート進行中で手離れを急ぎたい動機</strong>を考慮すると、V側も強気指値で勝負する価値はあり。ネゴ根拠：「IVと同じ路線価10.5万、同じ接道、同じ売主、同じ業者。IVが4,800〜4,950万で評価されるなら、延床の狭いⅤは当然それ以下」。</p>
+
+    <p class="section-note">— 不動産仕入部 ハルト・リョウ・アキ・村田先生 ／ 精査日: 2026-12-19</p>
+  </div>
+
+</div>
+
+<!-- TC Share Bar: https://teruyone.github.io/tc-properties/properties/20261219_beregance-inage5_review.html -->
+<style>
+#tc-share-bar{position:fixed;bottom:0;left:0;right:0;z-index:1000;background:#1a237e;color:#fff;display:flex;align-items:center;gap:8px;padding:10px 16px;box-shadow:0 -2px 8px rgba(0,0,0,0.25);}
+#tc-share-url{flex:1;min-width:0;padding:7px 10px;border:1px solid rgba(255,255,255,0.35);border-radius:4px;background:rgba(255,255,255,0.12);color:#fff;font-size:12px;outline:none;}
+#tc-copy-btn{flex-shrink:0;padding:7px 14px;background:#fff;color:#1a237e;border:none;border-radius:4px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap;}
+#tc-copy-btn:hover{background:#e8eaf6;}
+</style>
+<div id="tc-share-bar">
+  <span style="font-size:11px;white-space:nowrap;flex-shrink:0;opacity:0.8;">📤 共有URL</span>
+  <input id="tc-share-url" type="text" value="https://teruyone.github.io/tc-properties/properties/20261219_beregance-inage5_review.html" readonly>
+  <button id="tc-copy-btn" onclick="tcCopy()">📋 コピー</button>
+</div>
+<script>
+function tcCopy(){
+  var u=document.getElementById('tc-share-url').value;
+  var b=document.getElementById('tc-copy-btn');
+  function done(){b.textContent='✅ コピー済み';setTimeout(function(){b.textContent='📋 コピー';},2500);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(u).then(done).catch(function(){
+      var i=document.getElementById('tc-share-url');i.select();i.setSelectionRange(0,99999);document.execCommand('copy');done();
+    });
+  } else {
+    var i=document.getElementById('tc-share-url');i.select();i.setSelectionRange(0,99999);document.execCommand('copy');done();
+  }
+}
+</script>
+</body>
+</html>
