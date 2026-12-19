@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>フロンティアアパートメント生田Ⅴ — チーム精査レポート</title>
+<style>
+body { font-family: "Hiragino Sans", "Yu Gothic", sans-serif; background:#f3f4f6; margin:0; padding:20px; color:#1f2937; }
+.container { max-width:1200px; margin:0 auto; }
+.header { background:linear-gradient(135deg,#1e3a8a 0%,#1e40af 100%); color:white; padding:32px 24px; border-radius:12px 12px 0 0; }
+.header h1 { margin:0 0 8px 0; font-size:28px; }
+.header .meta { opacity:0.9; font-size:14px; }
+.alert-ng { background:#dc2626; color:white; padding:20px 24px; font-size:20px; font-weight:bold; text-align:center; border-radius:8px; margin:16px 0; box-shadow:0 4px 12px rgba(220,38,38,0.4); }
+.card { background:white; border-radius:12px; padding:24px; margin-bottom:16px; box-shadow:0 1px 3px rgba(0,0,0,0.08); }
+.card h2 { margin:0 0 16px 0; padding-bottom:8px; border-bottom:3px solid; font-size:20px; }
+.c-teal h2 { color:#0f766e; border-color:#0f766e; }
+.c-orange h2 { color:#c2410c; border-color:#c2410c; }
+.c-blue h2 { color:#1d4ed8; border-color:#1d4ed8; }
+.c-green h2 { color:#15803d; border-color:#15803d; }
+.c-brown h2 { color:#78350f; border-color:#78350f; }
+.c-purple h2 { color:#6d28d9; border-color:#6d28d9; }
+.c-gray h2 { color:#374151; border-color:#374151; }
+.summary-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:12px; }
+.summary-item { background:#f9fafb; padding:12px; border-radius:8px; border-left:4px solid #1e40af; }
+.summary-item .label { font-size:12px; color:#6b7280; margin-bottom:4px; }
+.summary-item .value { font-size:16px; font-weight:bold; color:#111827; }
+table { width:100%; border-collapse:collapse; margin:8px 0; }
+th, td { padding:10px 12px; text-align:left; border-bottom:1px solid #e5e7eb; }
+th { background:#f9fafb; font-weight:600; font-size:14px; color:#4b5563; }
+.ok { color:#15803d; font-weight:bold; }
+.ng { color:#dc2626; font-weight:bold; }
+.warn { color:#d97706; font-weight:bold; }
+.link-btn { display:inline-block; background:#1e40af; color:white !important; padding:10px 20px; border-radius:8px; text-decoration:none; margin:6px 8px 6px 0; font-weight:600; }
+.link-btn:hover { background:#1e3a8a; }
+.link-btn.survey { background:#0f766e; }
+.link-btn.survey:hover { background:#115e59; }
+.link-btn.red { background:#dc2626; }
+.highlight-box { background:#fef2f2; border-left:5px solid #dc2626; padding:16px; margin:12px 0; border-radius:4px; }
+.highlight-box.warn { background:#fffbeb; border-color:#d97706; }
+.highlight-box.ok { background:#f0fdf4; border-color:#15803d; }
+ul { padding-left:20px; margin:8px 0; }
+li { margin:4px 0; line-height:1.6; }
+.name-tag { display:inline-block; background:#1e40af; color:white; padding:4px 10px; border-radius:4px; font-size:13px; margin-right:8px; }
+.c-orange .name-tag { background:#c2410c; }
+.c-blue .name-tag { background:#1d4ed8; }
+.c-green .name-tag { background:#15803d; }
+.c-brown .name-tag { background:#78350f; }
+.c-teal .name-tag { background:#0f766e; }
+.quote { color:#6b7280; font-style:italic; font-size:14px; margin-top:8px; }
+.verdict-row { display:grid; grid-template-columns:140px 1fr 80px; gap:12px; padding:8px 0; border-bottom:1px solid #f3f4f6; }
+</style>
+</head>
+<body>
+<!-- TC Link Bar -->
+<div id="tc-link-bar" style="position:fixed;top:0;left:0;right:0;z-index:999;background:#1a237e;color:#fff;display:flex;gap:8px;padding:8px 16px;box-shadow:0 2px 6px rgba(0,0,0,0.2);flex-wrap:wrap;">
+<a href="https://teruyone.github.io/tc-properties/properties/20261219_frontier-ikuta5_DD.html" target="_blank" style="background:#fff;color:#1a237e;padding:5px 12px;border-radius:4px;font-size:12px;font-weight:700;text-decoration:none;">📋 DDリスト</a><a href="https://teruyone.github.io/tc-properties/ig-sheet/?price=9130&ltvInput=100&ltvRatio=100&costsRate=7&loanTerm=35&intRate=2.6&grossYield=6.50&floorArea=128.09&effectRate=100&vacancyRate=5&parkVacancy=5&parkingUnit=0&parkingCnt=0&otherIncome=0&rentDecline=1&mgmtRate=5&bmUnit=200&utilUnit=50&buildUnit=550000&insurRate=0.3&taxRate=7&repairRate=0.1&restoreUnit=5000&turnover=25&adMonths=1&otherExpense=0&buildAge=0&taxRateIncome=20&pi_price_inp=9130&pi_age_inp=0&pi_yield_inp=6.50&pi_area_inp=128.09&pi_rooms_inp=7&ik_land_area=176.38&ik_route_price=16.5&ik_correction=1.00&ik_multiplier=1.00&ik_land_direct=0&ik_build_direct=0&buildRatio=70&ik_deteri_grade=3&_repayMode=%E5%85%83%E5%88%A9%E5%9D%87%E7%AD%89&_addr=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%A4%9A%E6%91%A9%E5%8C%BA%E7%94%9F%E7%94%B0%E5%85%AB%E4%B8%81%E7%9B%AE3494%E7%95%AA3" target="_blank" style="background:#e8f5e9;color:#2e7d32;padding:5px 12px;border-radius:4px;font-size:12px;font-weight:700;text-decoration:none;margin-left:4px;">📊 IG+【資料賃料】</a><a href="https://teruyone.github.io/tc-properties/ig-sheet/?price=9130&ltvInput=100&ltvRatio=100&costsRate=7&loanTerm=35&intRate=2.6&grossYield=6.50&floorArea=128.09&effectRate=100&vacancyRate=5&parkVacancy=5&parkingUnit=0&parkingCnt=0&otherIncome=0&rentDecline=1&mgmtRate=5&bmUnit=200&utilUnit=50&buildUnit=550000&insurRate=0.3&taxRate=7&repairRate=0.1&restoreUnit=5000&turnover=25&adMonths=1&otherExpense=0&buildAge=0&taxRateIncome=20&pi_price_inp=9130&pi_age_inp=0&pi_yield_inp=5.93&pi_area_inp=128.09&pi_rooms_inp=7&ik_land_area=176.38&ik_route_price=16.5&ik_correction=1.00&ik_multiplier=1.00&ik_land_direct=0&ik_build_direct=0&buildRatio=70&ik_deteri_grade=3&_repayMode=%E5%85%83%E5%88%A9%E5%9D%87%E7%AD%89&_addr=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%A4%9A%E6%91%A9%E5%8C%BA%E7%94%9F%E7%94%B0%E5%85%AB%E4%B8%81%E7%9B%AE3494%E7%95%AA3" target="_blank" style="background:#f1f8e9;color:#33691e;padding:5px 12px;border-radius:4px;font-size:12px;font-weight:700;text-decoration:none;margin-left:4px;">📊 IG+【スマサテ賃料】</a><a href="https://teruyone.github.io/tc-properties/tamagawa-analysis/20261219_frontier-ikuta5_TG.html" target="_blank" style="background:#fff3e0;color:#e65100;padding:5px 12px;border-radius:4px;font-size:12px;font-weight:700;text-decoration:none;margin-left:4px;">📈 玉川式</a><a href="https://teruyone.github.io/tc-properties/properties/20261219_frontier-ikuta5_survey.html" target="_blank" style="background:#e3f2fd;color:#0d47a1;padding:5px 12px;border-radius:4px;font-size:12px;font-weight:700;text-decoration:none;margin-left:4px;">🔍 物件調査</a>
+</div>
+<div style="margin-top:48px;">
+
+<div class="container">
+
+<div class="header">
+  <h1>フロンティアアパートメント生田Ⅴ — チーム精査レポート</h1>
+  <div class="meta">精査日: 2026年12月19日 ／ 仕入部: ハルト・リョウ・アキ・村田先生</div>
+</div>
+
+<div class="alert-ng">⚠️ 即NG判定 — 土砂災害特別警戒区域（レッドゾーン）該当により見送り推奨</div>
+
+<!-- 物件サマリーカード -->
+<div class="card c-gray">
+  <h2>物件サマリー</h2>
+  <div class="summary-grid">
+    <div class="summary-item"><div class="label">所在地</div><div class="value">川崎市多摩区生田八丁目</div></div>
+    <div class="summary-item"><div class="label">交通</div><div class="value">小田急小田原線「生田」駅 徒歩8分</div></div>
+    <div class="summary-item"><div class="label">価格</div><div class="value">9,130万円（税込）</div></div>
+    <div class="summary-item"><div class="label">表面利回り</div><div class="value">6.50%</div></div>
+    <div class="summary-item"><div class="label">年間賃料</div><div class="value">594万円</div></div>
+    <div class="summary-item"><div class="label">構造</div><div class="value">木造2階建</div></div>
+    <div class="summary-item"><div class="label">築年</div><div class="value">新築（令和9年3月末完成予定）</div></div>
+    <div class="summary-item"><div class="label">戸数</div><div class="value">7戸（1K×4＋1K+ロフト×3）</div></div>
+    <div class="summary-item"><div class="label">土地/延床</div><div class="value">176.38㎡ / 128.09㎡</div></div>
+    <div class="summary-item"><div class="label">取引態様</div><div class="value">売主（手数料3%）</div></div>
+    <div class="summary-item"><div class="label">売主</div><div class="value">株式会社フロンティアハウス</div></div>
+    <div class="summary-item"><div class="label">性能評価</div><div class="value">劣化対策等級3取得</div></div>
+  </div>
+</div>
+
+<!-- キャプテン基準 -->
+<div class="card c-purple">
+  <h2>キャプテン基準チェック</h2>
+  <table>
+    <tr><th>項目</th><th>本物件</th><th>基準</th><th>判定</th></tr>
+    <tr><td>エリア</td><td>川崎市多摩区（16号内）</td><td>一都三県16号内</td><td class="ok">✓ OK</td></tr>
+    <tr><td>価格</td><td>9,130万円</td><td>≤ 1億円</td><td class="ok">✓ OK</td></tr>
+    <tr><td>築年</td><td>新築</td><td>築10年以内</td><td class="ok">✓ OK</td></tr>
+    <tr><td>表面利回り（資料）</td><td>6.50%</td><td>≥ 8.0%</td><td class="ng">✗ NG（▲1.5pt）</td></tr>
+    <tr><td>表面利回り（スマサテ考慮）</td><td>5.93%</td><td>≥ 8.0%</td><td class="ng">✗ NG（▲2.07pt）</td></tr>
+    <tr><td>除外条件（レッドゾーン等）</td><td>土砂災害レッドゾーン該当</td><td>非該当</td><td class="ng">✗ 即NG</td></tr>
+  </table>
+</div>
+
+<!-- 路線価・ハザード・スマサテ -->
+<div class="card c-teal">
+  <h2>🗺️ 路線価・ハザードマップ・スマサテ査定（ハルト調査）</h2>
+
+  <div class="highlight-box">
+    <strong>🚨 ハザード即NG：土砂災害特別警戒区域（急傾斜地の崩壊）指定済み</strong><br>
+    生田八丁目は多摩丘陵の丘陵地。物件所在地付近に赤帯（特別警戒区域）と黄帯（警戒区域）が広範囲に広がる。<br>
+    融資行の嫌気・保険の制約・将来売却時の出口悪化が確実視される。
+  </div>
+
+  <h3 style="margin-top:20px; color:#0f766e;">相続路線価（chikamap.jp 令和7年分）</h3>
+  <table>
+    <tr><th>項目</th><th>値</th></tr>
+    <tr><td>路線価</td><td><strong>16.5万円/㎡</strong>（借地権割合 D 60%）</td></tr>
+    <tr><td>土地値</td><td>16.5万円 × 176.38㎡ = <strong>2,910万円</strong></td></tr>
+    <tr><td>土地値率</td><td>31.9%（基準70%に遠く及ばず）</td></tr>
+  </table>
+
+  <h3 style="margin-top:20px; color:#0f766e;">ハザードマップ（重ねるハザードマップ）</h3>
+  <table>
+    <tr><th>種別</th><th>判定</th></tr>
+    <tr><td>洪水浸水想定</td><td class="ok">✅ 非該当</td></tr>
+    <tr><td>土砂災害警戒区域</td><td class="ng">❌ レッドゾーン該当（急傾斜地の崩壊・特別警戒区域指定済）</td></tr>
+    <tr><td>津波浸水想定</td><td class="ok">✅ 非該当</td></tr>
+    <tr><td>液状化危険度</td><td>確認不可</td></tr>
+    <tr><td>内水浸水</td><td class="ok">✅ 非該当</td></tr>
+    <tr><td><strong>総合判定</strong></td><td class="ng"><strong>即NG</strong></td></tr>
+  </table>
+
+  <h3 style="margin-top:20px; color:#0f766e;">スマサテ賃料査定</h3>
+  <table>
+    <tr><th>部屋</th><th>面積</th><th>資料賃料</th><th>査定（礼金0）</th><th>査定（礼金1）</th><th>査定（礼金2）</th></tr>
+    <tr><td>1階 1K</td><td>18.29㎡</td><td>69,750円（平均）</td><td>66,000円</td><td><strong>64,000円</strong></td><td>61,000円</td></tr>
+    <tr><td>2階 1K+ロフト</td><td>18.29㎡</td><td>72,333円（平均）</td><td>68,000円</td><td><strong>65,000円</strong></td><td>63,000円</td></tr>
+  </table>
+  <p>スマサテ考慮賃料（礼金1ヶ月採用）: 月間 <strong>451,000円</strong>／年間 <strong>541.2万円</strong><br>
+  スマサテ考慮利回り: <strong>5.93%</strong>（資料6.50%比 ▲0.57pt／資料賃料との乖離 ▲8.9%）</p>
+  <p><a href="https://owners.sumasate.jp/assessment_results/636572" class="link-btn survey" target="_blank">スマサテ結果URL</a></p>
+</div>
+
+<!-- ハルト -->
+<div class="card c-orange">
+  <h2><span class="name-tag">ハルト</span>エリア・利回り分析</h2>
+
+  <h3 style="color:#c2410c;">✅ エリアの良さは本物</h3>
+  <ul>
+    <li><strong>生田駅</strong>は小田急小田原線、新宿28分・下北沢25分・代々木上原23分で都心アクセス優秀</li>
+    <li>乗降客数 約2.5万人/日、専修大・明治大生田キャンパスの<strong>学生需要が安定</strong></li>
+    <li>1K/18〜20㎡・徒歩8分の相場は家賃6.8〜7.2万円がボリュームゾーン</li>
+    <li>設備（オートロック・宅配BOX・浴乾・独立洗面）は標準装備充実で女性単身層も狙える</li>
+  </ul>
+
+  <h3 style="color:#c2410c;">❌ 立地以外の決定的マイナス</h3>
+  <ul>
+    <li><strong>レッドゾーン該当</strong>がキャプテン基準除外条件のど真ん中に抵触。新築プレミアムで初期は埋まっても、10年後の売却で必ず痛む</li>
+    <li>利回り6.50%（スマサテ考慮5.93%）は新築基準7.1%に対し▲1.17〜1.5pt。保障切れ後の実質利回りは5%台</li>
+    <li>学生主体の4年回転リスク、BM契約必須縛り（流動性リスク）</li>
+  </ul>
+
+  <div class="highlight-box">
+    <strong>ハルト結論：本物件は追わないのが正解。</strong>
+    レッドゾーン＋利回り▲1.5pt＋BM縛り＋土地値率31.9%の四重苦。山崎様への見送り回答を推奨。
+  </div>
+</div>
+
+<!-- リョウ -->
+<div class="card c-blue">
+  <h2><span class="name-tag">リョウ</span>DD（デューデリジェンス）</h2>
+
+  <h3 style="color:#1d4ed8;">✅ 確認済み（提供情報から読み取れる事項）</h3>
+  <ul>
+    <li><strong>新耐震（2000年基準）</strong>完全準拠／劣化対策等級3級取得</li>
+    <li>設計住宅性能評価取得済／建設住宅性能評価取得<strong>予定</strong></li>
+    <li>建築確認番号: 第25KAK建確03630号 令和8年3月9日</li>
+    <li>接道: 42条2項道路（公道）／<strong>セットバック済15.59㎡</strong> → 再建築可能</li>
+    <li>用途地域: 第一種低層／最低敷地125㎡→176.38㎡でクリア／外壁後退1m</li>
+  </ul>
+
+  <h3 style="color:#1d4ed8;">🚩 最大リスク</h3>
+
+  <div class="highlight-box">
+    <strong>🔴 リスク1: 売主指定条件トリプル縛り</strong>
+    <ul>
+      <li><strong>BM契約5%+税（総賃料）</strong>: IG+/BRICKSデフォ2.75%比で実質▲1.5pt以上の利回り毀損</li>
+      <li>火災保険 売主指定: 相場比割高の可能性</li>
+      <li>司法書士 売主指定: 登記費用が市場価格より高くなる傾向</li>
+    </ul>
+  </div>
+
+  <div class="highlight-box">
+    <strong>🔴 リスク2: 「1年満室保障」の実態不明</strong><br>
+    保障範囲・金額・主体・条件すべて書面未確認。宅建業法上の広告規制対象で、契約書別紙での明文化がなければ口約束と同じ。
+  </div>
+
+  <div class="highlight-box warn">
+    <strong>🟡 その他リスク</strong>
+    <ul>
+      <li>プロパンガス＋無償貸与契約の違約金リスク</li>
+      <li>宅地造成工事規制区域の擁壁状態要確認</li>
+      <li>売主倒産時の影響（契約当事者の重複）</li>
+    </ul>
+  </div>
+
+  <p class="quote">「ちょっと待ってください、この売主指定3点は収支とリスク両面で見過ごせない縛りです」</p>
+  <p><a href="PLACEHOLDER_DD_URL" class="link-btn" id="dd-link">DDチェックリスト</a></p>
+</div>
+
+<!-- アキ -->
+<div class="card c-green">
+  <h2><span class="name-tag">アキ</span>IG+ 収支計算 + 玉川式シート</h2>
+
+  <h3 style="color:#15803d;">収益サマリー（資料賃料ベース）</h3>
+  <table>
+    <tr><th>項目</th><th>値</th></tr>
+    <tr><td>満室賃料</td><td>5,940,000円/年</td></tr>
+    <tr><td>実収入（空室5%）</td><td>5,643,000円</td></tr>
+    <tr><td>費用合計</td><td>▲1,050,826円</td></tr>
+    <tr><td><strong>NOI</strong></td><td><strong>4,592,174円（NOI利回り 5.03%）</strong></td></tr>
+  </table>
+
+  <h3 style="color:#15803d;">融資2パターン × 資料賃料</h3>
+  <table>
+    <tr><th>融資</th><th>年返済</th><th>CF</th><th>CF率</th><th>CCR</th><th>自己資金</th></tr>
+    <tr><td>①オリックス（100%・2.6%・35年）</td><td>▲3,978,979</td><td>613,195円</td><td class="ng">0.67%</td><td class="ng">9.59%</td><td>639万円</td></tr>
+    <tr><td>②auじぶん（95%・2.4%・35年）</td><td>▲3,668,105</td><td>924,069円</td><td class="ok">1.01%</td><td class="ng">8.43%</td><td>1,096万円</td></tr>
+  </table>
+
+  <h3 style="color:#15803d;">キャプテン6指標チェック</h3>
+  <table>
+    <tr><th>指標</th><th>基準</th><th>オリックス</th><th>auじぶん</th></tr>
+    <tr><td>価格</td><td>≤1億</td><td class="ok">✓ 9,130万</td><td class="ok">✓ 9,130万</td></tr>
+    <tr><td>利回り</td><td>≥8.0%</td><td class="ng">✗ 6.50%</td><td class="ng">✗ 6.50%</td></tr>
+    <tr><td>CF率</td><td>≥1.0%</td><td class="ng">✗ 0.67%</td><td class="ok">✓ 1.01%</td></tr>
+    <tr><td>CCR</td><td>≥15%</td><td class="ng">✗ 9.59%</td><td class="ng">✗ 8.43%</td></tr>
+    <tr><td>積算比率</td><td>≥60%</td><td class="ng">✗ 53%</td><td class="ng">✗ 53%</td></tr>
+    <tr><td>10年目税引後IRR</td><td>≥25%</td><td colspan="2">玉川式シートで確認（路線価反映後）</td></tr>
+  </table>
+
+  <h3 style="color:#15803d;">積算評価（路線価16.5万円/㎡反映後）</h3>
+  <ul>
+    <li>土地値: 2,910万円</li>
+    <li>建物評価（劣化等級3・24万/㎡・築0年）: 3,074万円</li>
+    <li><strong>積算合計: 4,831万円（積算比率 52.9%）</strong></li>
+  </ul>
+
+  <p class="quote">「新築基準7.1%比▲1.5pt、CCRいずれもB(15%)未達。BM5%適用でNOIは更に▲4.5万/年削れます」</p>
+
+  <p>
+    <a href="PLACEHOLDER_IG_URL" class="link-btn" id="ig-link">IG+【資料賃料】</a>
+    <a href="PLACEHOLDER_IG_SUMASATE_URL" class="link-btn" id="ig-sumasate-link">IG+【スマサテ賃料】</a>
+    <a href="PLACEHOLDER_TG_URL" class="link-btn" id="tg-link">玉川式シート</a>
+  </p>
+</div>
+
+<!-- 村田先生 -->
+<div class="card c-brown">
+  <h2><span class="name-tag">村田先生</span>建築士コメント</h2>
+
+  <p class="quote">「現場を見ないと断言はできませんが、資料から読み取れることをお伝えします」</p>
+
+  <h3 style="color:#78350f;">✅ 建築面プラス評価</h3>
+  <ul>
+    <li><strong>2000年基準完全準拠木造</strong>（過去30年で最も耐震性能の整った世代）</li>
+    <li>劣化対策等級3級取得＝<strong>75〜90年の耐久性能</strong>を設計担保</li>
+    <li>カラーベスト屋根は軽量で耐震的に有利、修繕コストも軽い（10〜12年目に塗装60〜90万）</li>
+    <li>セットバック済・42条2項道路でクリーン</li>
+  </ul>
+
+  <h3 style="color:#78350f;">⚠️ 建築面の注意点</h3>
+  <ul>
+    <li><strong>建設住宅性能評価は「取得予定」= 未取得</strong>。引渡時の原本受領を契約書で担保必須</li>
+    <li>一種低層＋最低敷地125㎡＋外壁後退1m = 出口は中古アパート売却が現実的（マンション化不可）</li>
+    <li>宅地造成工事規制区域 = 擁壁の状態を現地で必須確認（丘陵地）</li>
+    <li>プロパンガス＋無償貸与契約の違約金リスク</li>
+  </ul>
+
+  <h3 style="color:#78350f;">修繕カレンダー</h3>
+  <ul>
+    <li>直近5年: ほぼ修繕なし</li>
+    <li>10〜15年目（第1回大規模修繕）: <strong>約300〜435万円</strong>（外壁・屋根・防水・給湯器全数交換）</li>
+    <li>20〜25年目（第2回）: 約300〜450万円</li>
+  </ul>
+
+  <div class="highlight-box">
+    <strong>村田総評:</strong> 「書類は優等生、現場は要検品。建設性能評価書の引渡時交付を契約書に明記すれば、建築的な懸念はほぼ解消されます。木造としては合格レベルの物件です」
+    <br><br>
+    建築面では致命的な地雷なし。<strong>しかしハザード側で即NG判定が出たため、建築評価と関係なく見送り推奨</strong>。
+  </div>
+</div>
+
+<!-- キャプテンへの確認事項 -->
+<div class="card c-purple">
+  <h2>📋 キャプテンへの確認事項（優先順位付き）</h2>
+  <ol>
+    <li><strong>【即判定】</strong>土砂災害レッドゾーン該当により、通常は即NGでアセットプラン山崎様にお見送り回答で良いか</li>
+    <li><strong>【山崎様への返信文案】</strong>「資料ありがとうございます。社内で精査しました。本物件は土砂災害特別警戒区域に該当し弊社基準上見送りとなります。引き続き別物件のご紹介をお願いいたします」の3行完結案で良いか</li>
+    <li>仮に基準を一部緩和してでも検討する場合:
+      <ul>
+        <li>BM契約5%+税の詳細（契約期間・中途解約条項・課金ベース）</li>
+        <li>1年満室保障の契約書別紙（範囲・金額・主体）</li>
+        <li>火災保険・司法書士・プロパンガスの指定業者条件</li>
+      </ul>
+    </li>
+  </ol>
+</div>
+
+<!-- チーム総合所見 -->
+<div class="card c-gray">
+  <h2>🎯 チーム総合所見</h2>
+
+  <div class="highlight-box">
+    <strong>最大リスク: 土砂災害特別警戒区域（レッドゾーン）該当</strong><br>
+    融資行の嫌気・保険の制約・将来売却時の出口悪化すべてに影響。キャプテン基準の除外条件ど真ん中。
+  </div>
+
+  <h3>チーム判定</h3>
+  <table>
+    <tr><th>メンバー</th><th>判定</th><th>主要理由</th></tr>
+    <tr><td>ハルト</td><td class="ng">見送り</td><td>レッドゾーン＋利回り▲1.5pt＋BM縛り＋土地値率31.9%</td></tr>
+    <tr><td>リョウ</td><td class="warn">保留〜見送り</td><td>売主指定3条件＋満室保障の実態不明</td></tr>
+    <tr><td>アキ</td><td class="ng">数字は見送り</td><td>CCR両ローンでB未達、積算52.9%、CF率0.67%(オリックス)</td></tr>
+    <tr><td>村田先生</td><td class="warn">建築は合格・総合見送り</td><td>建築面は致命的地雷なし。だがハザード即NGに勝てず</td></tr>
+  </table>
+
+  <h3>次のアクション</h3>
+  <ul>
+    <li>アセットプラン山崎様へ丁寧な見送り回答（関係維持のため）</li>
+    <li>稲毛Ⅴの話も並行しているため、別物件の継続紹介を依頼</li>
+    <li>同エリア（川崎市多摩区・小田急沿線）でハザード問題のない駅近1Kアパートを継続サーチ</li>
+  </ul>
+
+  <div class="highlight-box ok">
+    <strong>結論: 即NG（レッドゾーン該当）により見送り推奨。</strong><br>
+    物件自体の建築品質は高いが、ハザード・利回り・BM縛りの三重苦で買付対象とならない。
+  </div>
+</div>
+
+<div class="card c-teal">
+  <h2>📎 物件調査レポート（詳細スクショ付き）</h2>
+  <p>スマサテ賃料査定・chikamap路線価・重ねるハザードマップのスクリーンショットをまとめて確認できます。</p>
+  <p><a href="PLACEHOLDER_SURVEY_URL" class="link-btn survey" id="survey-link">物件調査レポートを開く</a></p>
+</div>
+
+</div>
+
+<!-- TC Share Bar: https://teruyone.github.io/tc-properties/properties/20261219_frontier-ikuta5_review.html -->
+<style>
+#tc-share-bar{position:fixed;bottom:0;left:0;right:0;z-index:1000;background:#1a237e;color:#fff;display:flex;align-items:center;gap:8px;padding:10px 16px;box-shadow:0 -2px 8px rgba(0,0,0,0.25);}
+#tc-share-url{flex:1;min-width:0;padding:7px 10px;border:1px solid rgba(255,255,255,0.35);border-radius:4px;background:rgba(255,255,255,0.12);color:#fff;font-size:12px;outline:none;}
+#tc-copy-btn{flex-shrink:0;padding:7px 14px;background:#fff;color:#1a237e;border:none;border-radius:4px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap;}
+#tc-copy-btn:hover{background:#e8eaf6;}
+</style>
+<div id="tc-share-bar">
+  <span style="font-size:11px;white-space:nowrap;flex-shrink:0;opacity:0.8;">📤 共有URL</span>
+  <input id="tc-share-url" type="text" value="https://teruyone.github.io/tc-properties/properties/20261219_frontier-ikuta5_review.html" readonly>
+  <button id="tc-copy-btn" onclick="tcCopy()">📋 コピー</button>
+</div>
+<script>
+function tcCopy(){
+  var u=document.getElementById('tc-share-url').value;
+  var b=document.getElementById('tc-copy-btn');
+  function done(){b.textContent='✅ コピー済み';setTimeout(function(){b.textContent='📋 コピー';},2500);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(u).then(done).catch(function(){
+      var i=document.getElementById('tc-share-url');i.select();i.setSelectionRange(0,99999);document.execCommand('copy');done();
+    });
+  } else {
+    var i=document.getElementById('tc-share-url');i.select();i.setSelectionRange(0,99999);document.execCommand('copy');done();
+  }
+}
+</script>
+</body>
+</html>
